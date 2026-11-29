@@ -2,13 +2,13 @@
 
 Date: 2026-11-29
 
-Jobs found: 44
+Jobs found: 49
 
 ---
 
-## Build and Test 555 Timer Device
+## Cinematic Tekken Video Edit
 
-Link: https://www.freelancer.com/projects/circuit-design/Build-Test-Timer-Device
+Link: https://www.freelancer.com/projects/sound-design/Cinematic-Tekken-Video-Edit
 
 Description: 
 
@@ -16,7 +16,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Build and Test 555 Timer Device
+I reviewed your project: Cinematic Tekken Video Edit
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -32,9 +32,9 @@ Best regards
 
 ---
 
-## PaperBillions-Style YouTube Video Editing
+## Imitation Jewellery Photography and E-commerce Management (Shopify & Meesho)
 
-Link: https://www.freelancer.com/projects/ai-voiceover/PaperBillions-Style-YouTube-Video
+Link: https://www.freelancer.com/projects/video-editing/Imitation-Jewellery-Photography-Reels
 
 Description: 
 
@@ -42,7 +42,137 @@ Description:
 
 Hello,
 
-I reviewed your project: PaperBillions-Style YouTube Video Editing
+I reviewed your project: Imitation Jewellery Photography and E-commerce Management (Shopify & Meesho)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## HackEurope 2027 Launch Video Editor
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/HackEurope-Launch-Video-Editor
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: HackEurope 2027 Launch Video Editor
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## AI Operations Manager, Property Management (Remote, Part Time)
+
+Link: https://www.freelancer.com/projects/ai-automation/Operations-Manager-Property-Management
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: AI Operations Manager, Property Management (Remote, Part Time)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Part-time Online Lecturers – ABE UK Level 4 Business Management (Zoom)
+
+Link: https://www.freelancer.com/projects/business-management/Part-time-Online-Lecturers-ABE
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Part-time Online Lecturers – ABE UK Level 4 Business Management (Zoom)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## TikTok Video for App Event
+
+Link: https://www.freelancer.com/projects/tiktok/TikTok-Video-for-App-Event
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: TikTok Video for App Event
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Build and Test 555 Timer Device
+
+Link: https://www.freelancer.com/projects/circuit-design/Build-Test-Timer-Device
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Build and Test 555 Timer Device
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -396,9 +526,9 @@ Best regards
 
 ---
 
-## Self-Service Cable TV Recharge App
+## Editor para Cursos Náuticos Profesionales
 
-Link: https://www.freelancer.com/projects/payment-gateway-integration/Self-Service-Cable-Recharge-App
+Link: https://www.freelancer.com/projects/ai-video-editing/Editor-para-Cursos-uticos-Profesionales
 
 Description: 
 
@@ -406,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Self-Service Cable TV Recharge App
+I reviewed your project: Editor para Cursos Náuticos Profesionales
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,35 +552,9 @@ Best regards
 
 ---
 
-## Heartfelt Punjabi PR Announcement Video
+## Boost MY Discord Membership Drive
 
-Link: https://www.freelancer.com/projects/cinematography/Heartfelt-Punjabi-Announcement-Video
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Heartfelt Punjabi PR Announcement Video
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Urgent Meta Ads Launch for Shopify
-
-Link: https://www.freelancer.com/projects/facebook-marketing/Urgent-Meta-Ads-Launch-for
+Link: https://www.freelancer.com/projects/discord/Boost-Discord-Membership-Drive
 
 Description: 
 
@@ -458,7 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Urgent Meta Ads Launch for Shopify
+I reviewed your project: Boost MY Discord Membership Drive
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -511,32 +615,6 @@ Description:
 Hello,
 
 I reviewed your project: Video YouTube Pendek Viral
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Boost MY Discord Membership Drive
-
-Link: https://www.freelancer.com/projects/discord/Boost-Discord-Membership-Drive
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Boost MY Discord Membership Drive
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -734,6 +812,32 @@ Best regards
 
 ---
 
+## PaperBillions-Style YouTube Video Editing
+
+Link: https://www.freelancer.com/projects/ai-voiceover/PaperBillions-Style-YouTube-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: PaperBillions-Style YouTube Video Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Creative Reels & Shorts Video Editor
 
 Link: https://www.freelancer.com/projects/content-creation/Creative-Reels-Shorts-Video-Editor
@@ -838,32 +942,6 @@ Best regards
 
 ---
 
-## TikTok Vanilla Yogurt Tutorial
-
-Link: https://www.freelancer.com/projects/tiktok/TikTok-Vanilla-Yogurt-Tutorial
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: TikTok Vanilla Yogurt Tutorial
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Content Writers Wanted – Beginners Welcome!
 
 Link: https://www.freelancer.com/projects/seo-writing/Content-Writers-Wanted-Beginners-Welcome
@@ -890,9 +968,9 @@ Best regards
 
 ---
 
-## Luxury Watch E-Commerce Site
+## Heartfelt Punjabi PR Announcement Video
 
-Link: https://www.freelancer.com/projects/shopify-site/Luxury-Watch-Commerce-Site
+Link: https://www.freelancer.com/projects/cinematography/Heartfelt-Punjabi-Announcement-Video
 
 Description: 
 
@@ -900,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Luxury Watch E-Commerce Site
+I reviewed your project: Heartfelt Punjabi PR Announcement Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,35 +994,9 @@ Best regards
 
 ---
 
-## Optimasi Penjualan Affiliate Shopee WhatsApp
+## Urgent Meta Ads Launch for Shopify
 
-Link: https://www.freelancer.com/projects/affiliate-marketing/Optimasi-Penjualan-Affiliate-Shopee
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Optimasi Penjualan Affiliate Shopee WhatsApp
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Translate and editor for video and photos
-
-Link: https://www.freelancer.com/projects/translation/Translate-editor-for-video-photos
+Link: https://www.freelancer.com/projects/facebook-marketing/Urgent-Meta-Ads-Launch-for
 
 Description: 
 
@@ -952,7 +1004,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Translate and editor for video and photos
+I reviewed your project: Urgent Meta Ads Launch for Shopify
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,6 +1046,32 @@ Best regards
 
 ---
 
+## Self-Service Cable TV Recharge App
+
+Link: https://www.freelancer.com/projects/payment-gateway-integration/Self-Service-Cable-Recharge-App
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Self-Service Cable TV Recharge App
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback
 
 Link: https://www.freelancer.com/projects/docker/Build-Dockerized-Product-Catalog-Manager
@@ -1005,6 +1083,32 @@ Description:
 Hello,
 
 I reviewed your project: Build a Dockerized Product Catalog Manager with PostgreSQL, JSON Import Preview and Rollback
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Translate and editor for video and photos
+
+Link: https://www.freelancer.com/projects/translation/Translate-editor-for-video-photos
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Translate and editor for video and photos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1046,9 +1150,9 @@ Best regards
 
 ---
 
-## Instagram & Facebook Video Editing
+## Acquire AI Knowledge Search Platform
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Instagram-Facebook-Video-Editing
+Link: https://www.freelancer.com/projects/postgresql/Acquire-Knowledge-Search-Platform
 
 Description: 
 
@@ -1056,7 +1160,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Instagram & Facebook Video Editing
+I reviewed your project: Acquire AI Knowledge Search Platform
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Med-Surg Presentation Slides Creation
+
+Link: https://www.freelancer.com/projects/medical-writing/Med-Surg-Presentation-Slides-Creation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Med-Surg Presentation Slides Creation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
