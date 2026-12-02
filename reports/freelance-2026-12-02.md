@@ -2,7 +2,111 @@
 
 Date: 2026-12-02
 
-Jobs found: 53
+Jobs found: 51
+
+---
+
+## Abuja & Lagos Consumer Interviewer
+
+Link: https://www.freelancer.com/projects/data-analysis/Abuja-Lagos-Consumer-Interviewer
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Abuja & Lagos Consumer Interviewer
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## 3D Animated Chanukah Music Video
+
+Link: https://www.freelancer.com/projects/3d-animation/Animated-Chanukah-Music-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: 3D Animated Chanukah Music Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Professional Photographer Needed for High-Quality Photography
+
+Link: https://www.freelancer.com/projects/adobe-photoshop/Professional-Photographer-Needed-for
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Professional Photographer Needed for High-Quality Photography
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Grabación POV tareas hogar -- 2
+
+Link: https://www.freelancer.com/projects/photography/Grabaci-POV-tareas-hogar
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Grabación POV tareas hogar -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -147,32 +251,6 @@ Description:
 Hello,
 
 I reviewed your project: AI Multimedia Editing SaaS Platform
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Classical Keyboard Tutoring Needed
-
-Link: https://www.freelancer.com/projects/music-lessons/Classical-Keyboard-Tutoring-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Classical Keyboard Tutoring Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,32 +500,6 @@ Best regards
 
 ---
 
-## SEO Website Content Writer Wanted
-
-Link: https://www.freelancer.com/projects/research/SEO-Website-Content-Writer-Wanted
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: SEO Website Content Writer Wanted
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Senior Full-Stack Developer Needed for JOBsolutely! – SaaS Platform Development
 
 Link: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-Needed-40845584
@@ -474,35 +526,9 @@ Best regards
 
 ---
 
-## MAV Health Company Verification
+## Match Word Marketing ( iPhone app)
 
-Link: https://www.freelancer.com/projects/photography/MAV-Health-Company-Verification
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: MAV Health Company Verification
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## 2.5-Minute 2D Animated Music Video
-
-Link: https://www.freelancer.com/projects/2d-animation/Minute-Animated-Music-Video
+Link: https://www.freelancer.com/projects/facebook-ads/Match-Word-Marketing-iPhone-app
 
 Description: 
 
@@ -510,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: 2.5-Minute 2D Animated Music Video
+I reviewed your project: Match Word Marketing ( iPhone app)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,58 +994,6 @@ Best regards
 
 ---
 
-## Bangalore Reels Creator for Conversions
-
-Link: https://www.freelancer.com/projects/video-editing/Bangalore-Reels-Creator-for-Conversions
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Bangalore Reels Creator for Conversions
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Clean Talking-Head YouTube Edit
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Clean-Talking-Head-YouTube-Edit
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Clean Talking-Head YouTube Edit
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## WordPress Post to Blogger Draft Post Migration
 
 Link: https://www.freelancer.com/projects/data-entry/WordPress-Post-Blogger-Draft-Post
@@ -1046,9 +1020,9 @@ Best regards
 
 ---
 
-## Simple Blender Solar System Animation
+## MAV Health Company Verification
 
-Link: https://www.freelancer.com/projects/blender/Simple-Blender-Solar-System-Animation
+Link: https://www.freelancer.com/projects/photography/MAV-Health-Company-Verification
 
 Description: 
 
@@ -1056,7 +1030,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Simple Blender Solar System Animation
+I reviewed your project: MAV Health Company Verification
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## 2.5-Minute 2D Animated Music Video
+
+Link: https://www.freelancer.com/projects/2d-animation/Minute-Animated-Music-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: 2.5-Minute 2D Animated Music Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1317,58 +1317,6 @@ Description:
 Hello,
 
 I reviewed your project: Concise Writing for Project Completion
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Polish My Instagram Videos
-
-Link: https://www.freelancer.com/projects/animation/Polish-Instagram-Videos
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Polish My Instagram Videos
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Emotive Story Video With Transitions - hexfield app
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Emotive-Story-Video-With-Transitions
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Emotive Story Video With Transitions - hexfield app
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
