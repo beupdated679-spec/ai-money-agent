@@ -2,7 +2,267 @@
 
 Date: 2026-12-03
 
-Jobs found: 48
+Jobs found: 45
+
+---
+
+## Energetic Event Video Editing
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Energetic-Event-Video-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Energetic Event Video Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Short-Form Video Editor - $1.50/Video, Follow My Edit Sheet
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Short-Form-Video-Editor-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Short-Form Video Editor - $1.50/Video, Follow My Edit Sheet
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Remote Admin & Social Media Interns
+
+Link: https://www.freelancer.com/projects/customer-service/Remote-Admin-Social-Media-Interns
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Remote Admin & Social Media Interns
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Field Sales for Rental Software
+
+Link: https://www.freelancer.com/projects/field-sales/Field-Sales-for-Rental-Software
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Field Sales for Rental Software
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Looking for a Blender 2D Grease Pencil Animator – 1-Minute Animation
+
+Link: https://www.freelancer.com/projects/blender/Looking-for-Blender-Grease-Pencil
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Looking for a Blender 2D Grease Pencil Animator – 1-Minute Animation
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Global AI Tool Testers Wanted
+
+Link: https://www.freelancer.com/projects/usability-testing/Global-Tool-Testers-Wanted
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Global AI Tool Testers Wanted
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Business Showcase WordPress Site
+
+Link: https://www.freelancer.com/projects/web-design/Business-Showcase-WordPress-Site-40847989
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Business Showcase WordPress Site
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Tamil Documentary Video Creator – Scriptwriting, Video Editing, Animation & Motion Graphics
+
+Link: https://www.freelancer.com/projects/video-editing/Tamil-Documentary-Video-Creator
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Tamil Documentary Video Creator – Scriptwriting, Video Editing, Animation & Motion Graphics
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Field Sales Demo Executive for Rental Shop Software (Anywhere India)
+
+Link: https://www.freelancer.com/projects/customer-service/Door-Door-Consumer-Sales-Executive
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Field Sales Demo Executive for Rental Shop Software (Anywhere India)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Motion Graphics Video Editing
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Motion-Graphics-Video-Editing-40847974
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Motion Graphics Video Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -58,32 +318,6 @@ Best regards
 
 ---
 
-## Backyard Product Videos & Instagram Management - 02/12/2026 23:21 EST
-
-Link: https://www.freelancer.com/projects/content-creation/Backyard-Product-Videos-Instagram
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Backyard Product Videos & Instagram Management - 02/12/2026 23:21 EST
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## AI Cartoon-to-Real Kindness Video
 
 Link: https://www.freelancer.com/projects/after-effects/Cartoon-Real-Kindness-Video
@@ -121,6 +355,32 @@ Description:
 Hello,
 
 I reviewed your project: Music Video Team & Manager
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Backyard Product Videos & Instagram Management - 02/12/2026 23:21 EST
+
+Link: https://www.freelancer.com/projects/content-creation/Backyard-Product-Videos-Instagram
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Backyard Product Videos & Instagram Management - 02/12/2026 23:21 EST
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -266,9 +526,9 @@ Best regards
 
 ---
 
-## Real Estate Visual Promo Posts
+## Engaging YouTube Scriptwriter
 
-Link: https://www.freelancer.com/projects/photo-editing/Real-Estate-Visual-Promo-Posts
+Link: https://www.freelancer.com/projects/script-writing/Engaging-YouTube-Scriptwriter
 
 Description: 
 
@@ -276,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Real Estate Visual Promo Posts
+I reviewed your project: Engaging YouTube Scriptwriter
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -292,35 +552,9 @@ Best regards
 
 ---
 
-## Penjelasan Fungsi Aplikasi Mudah Alih
+## Affiliate Marketers for Home Improvement
 
-Link: https://www.freelancer.com/projects/mobile-app-development/Penjelasan-Fungsi-Aplikasi-Mudah-Alih
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Penjelasan Fungsi Aplikasi Mudah Alih
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Luxury Packaging Cost Review Consultant/ Rate is $50.00 / Firm
-
-Link: https://www.freelancer.com/projects/consulting/Luxury-Packaging-Cost-Review-Consultant
+Link: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Home-Improvement
 
 Description: 
 
@@ -328,111 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Luxury Packaging Cost Review Consultant/ Rate is $50.00 / Firm
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cinematic Rainy Flat Tour
-
-Link: https://www.freelancer.com/projects/3d-animation/Cinematic-Rainy-Flat-Tour
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic Rainy Flat Tour
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## 3D Medical Animator for EMFACE | Realistic Facial Muscle Animation
-
-Link: https://www.freelancer.com/projects/rendering/Medical-Animator-for-EMFACE-Realistic
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: 3D Medical Animator for EMFACE | Realistic Facial Muscle Animation
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Indonesian Call Testing & Recording
-
-Link: https://www.freelancer.com/projects/data-entry/Indonesian-Call-Testing-Recording
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Indonesian Call Testing & Recording
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Create a 60-Second Maya Short
-
-Link: https://www.freelancer.com/projects/3d-animation/Create-Second-Maya-Short
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Create a 60-Second Maya Short
+I reviewed your project: Affiliate Marketers for Home Improvement
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -485,84 +615,6 @@ Description:
 Hello,
 
 I reviewed your project: Head of Content Growth (Organic) (Full-Time, $3,000/mo + Commissions)
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Parody Walt Disney Gift Video
-
-Link: https://www.freelancer.com/projects/ai-video-editing/Parody-Walt-Disney-Gift-Video
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Parody Walt Disney Gift Video
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Engaging YouTube Scriptwriter
-
-Link: https://www.freelancer.com/projects/script-writing/Engaging-YouTube-Scriptwriter
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Engaging YouTube Scriptwriter
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Affiliate Marketers for Home Improvement
-
-Link: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Home-Improvement
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Affiliate Marketers for Home Improvement
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,9 +916,9 @@ Best regards
 
 ---
 
-## AI-Cinematic Heartbreak Music Video
+## Penjelasan Fungsi Aplikasi Mudah Alih
 
-Link: https://www.freelancer.com/projects/ai-video-editing/Cinematic-Heartbreak-Music-Video
+Link: https://www.freelancer.com/projects/mobile-app-development/Penjelasan-Fungsi-Aplikasi-Mudah-Alih
 
 Description: 
 
@@ -874,7 +926,7 @@ Description:
 
 Hello,
 
-I reviewed your project: AI-Cinematic Heartbreak Music Video
+I reviewed your project: Penjelasan Fungsi Aplikasi Mudah Alih
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -890,9 +942,9 @@ Best regards
 
 ---
 
-## YouTube Shorts Video Batch Editing
+## Luxury Packaging Cost Review Consultant/ Rate is $50.00 / Firm
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Shorts-Video-Batch-Editing
+Link: https://www.freelancer.com/projects/consulting/Luxury-Packaging-Cost-Review-Consultant
 
 Description: 
 
@@ -900,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Shorts Video Batch Editing
+I reviewed your project: Luxury Packaging Cost Review Consultant/ Rate is $50.00 / Firm
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,9 +968,9 @@ Best regards
 
 ---
 
-## Monthly Stick-Figure History Animations
+## Cinematic Rainy Flat Tour
 
-Link: https://www.freelancer.com/projects/2d-animation/Monthly-Stick-Figure-History-Animations
+Link: https://www.freelancer.com/projects/3d-animation/Cinematic-Rainy-Flat-Tour
 
 Description: 
 
@@ -926,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Monthly Stick-Figure History Animations
+I reviewed your project: Cinematic Rainy Flat Tour
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -942,9 +994,9 @@ Best regards
 
 ---
 
-## Moodle Question Bank Data Entry -- 2
+## 3D Medical Animator for EMFACE | Realistic Facial Muscle Animation
 
-Link: https://www.freelancer.com/projects/xml/Moodle-Question-Bank-Data-Entry
+Link: https://www.freelancer.com/projects/rendering/Medical-Animator-for-EMFACE-Realistic
 
 Description: 
 
@@ -952,7 +1004,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Moodle Question Bank Data Entry -- 2
+I reviewed your project: 3D Medical Animator for EMFACE | Realistic Facial Muscle Animation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,35 +1020,9 @@ Best regards
 
 ---
 
-## Build Authentic Chicago FiveM RP Server
+## Real Estate Visual Promo Posts
 
-Link: https://www.freelancer.com/projects/community-management/Build-Authentic-Chicago-FiveM-Server
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Build Authentic Chicago FiveM RP Server
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Dual Office PowerPoint Welcome Screens
-
-Link: https://www.freelancer.com/projects/video-editing/Dual-Office-PowerPoint-Welcome-Screens
+Link: https://www.freelancer.com/projects/photo-editing/Real-Estate-Visual-Promo-Posts
 
 Description: 
 
@@ -1004,7 +1030,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Dual Office PowerPoint Welcome Screens
+I reviewed your project: Real Estate Visual Promo Posts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1124,35 +1150,9 @@ Best regards
 
 ---
 
-## Holiday Photo Retouching
+## Indonesian Call Testing & Recording
 
-Link: https://www.freelancer.com/projects/photo-retouching/Holiday-Photo-Retouching
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Holiday Photo Retouching
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## People Photo Solid Background Editing -- 2
-
-Link: https://www.freelancer.com/projects/image-processing/People-Photo-Solid-Background-Editing
+Link: https://www.freelancer.com/projects/data-entry/Indonesian-Call-Testing-Recording
 
 Description: 
 
@@ -1160,85 +1160,7 @@ Description:
 
 Hello,
 
-I reviewed your project: People Photo Solid Background Editing -- 2
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI GIS Election Survey Platform
-
-Link: https://www.freelancer.com/projects/ai-development/GIS-Election-Survey-Platform
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI GIS Election Survey Platform
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Grow US Social Media Following for Brand Accounts on Instagram and Tiktok
-
-Link: https://www.freelancer.com/projects/instagram-marketing/Grow-Social-Media-Following-for
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Grow US Social Media Following for Brand Accounts on Instagram and Tiktok
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## EdTech Platform Deployment & QA
-
-Link: https://www.freelancer.com/projects/android-app-development/EdTech-Platform-Deployment
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: EdTech Platform Deployment & QA
+I reviewed your project: Indonesian Call Testing & Recording
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
