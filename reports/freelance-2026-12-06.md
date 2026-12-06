@@ -2,7 +2,33 @@
 
 Date: 2026-12-06
 
-Jobs found: 47
+Jobs found: 46
+
+---
+
+## Simple 30-second Promo Video Edit
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Simple-second-Promo-Video-Edit
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Simple 30-second Promo Video Edit
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -485,32 +511,6 @@ Description:
 Hello,
 
 I reviewed your project: Amazon Product Feature Video Creation -- 2
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Solana Memecoin Growth Strategist & Community Lead (Pre-Launch Hype to 1M+ Scale)
-
-Link: https://www.freelancer.com/projects/community-management/Solana-Memecoin-Growth-Strategist
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Solana Memecoin Growth Strategist & Community Lead (Pre-Launch Hype to 1M+ Scale)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1161,32 +1161,6 @@ Description:
 Hello,
 
 I reviewed your project: Consistent Event Photo Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Political Reels Creator Needed
-
-Link: https://www.freelancer.com/projects/article-writing/Political-Reels-Creator-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Political Reels Creator Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
