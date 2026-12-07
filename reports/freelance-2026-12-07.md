@@ -2,7 +2,137 @@
 
 Date: 2026-12-07
 
-Jobs found: 41
+Jobs found: 40
+
+---
+
+## Ansys Engine Room CFD Analysis
+
+Link: https://www.freelancer.com/projects/ansys/Ansys-Engine-Room-CFD-Analysis
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Ansys Engine Room CFD Analysis
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Edit Engaging Travel Lifestyle Shorts -- 2
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Edit-Engaging-Travel-Lifestyle-Shorts
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Edit Engaging Travel Lifestyle Shorts -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Elegant Wedding Invitation Video
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Elegant-Wedding-Invitation-Video-40855066
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Elegant Wedding Invitation Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## College Fest Aftermovie Editing
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/College-Fest-Aftermovie-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: College Fest Aftermovie Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## College Fest Aftermovie Editing -- 2
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/College-Fest-Aftermovie-Editing-40855038
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: College Fest Aftermovie Editing -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -396,9 +526,9 @@ Best regards
 
 ---
 
-## Academic Paper Proofreading
+## Colorful Animated YouTube Shorts
 
-Link: https://www.freelancer.com/projects/academic-publishing/Academic-Paper-Proofreading-40854886
+Link: https://www.freelancer.com/projects/2d-animation/Colorful-Animated-YouTube-Shorts
 
 Description: 
 
@@ -406,7 +536,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Academic Paper Proofreading
+I reviewed your project: Colorful Animated YouTube Shorts
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Commercial AI Child Vocal Production
+
+Link: https://www.freelancer.com/projects/audio-editing/Commercial-Child-Vocal-Production
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Commercial AI Child Vocal Production
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -459,84 +615,6 @@ Description:
 Hello,
 
 I reviewed your project: YouTube Travel Story Video Editor -- 2
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Personal Instagram Reels Editing
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Personal-Instagram-Reels-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Personal Instagram Reels Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Long-Term Product Photographer, Videographer & Video Editor (Egypt-based), for a wooden furniture brand
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Long-Term-Product-Photographer
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Long-Term Product Photographer, Videographer & Video Editor (Egypt-based), for a wooden furniture brand
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Commercial AI Child Vocal Production
-
-Link: https://www.freelancer.com/projects/audio-editing/Commercial-Child-Vocal-Production
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Commercial AI Child Vocal Production
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -838,110 +916,6 @@ Best regards
 
 ---
 
-## AI Social Media Content Writer
-
-Link: https://www.freelancer.com/projects/ai-content-creation/Social-Media-Content-Writer
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Social Media Content Writer
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Clean YouTube Shorts Editor
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Clean-YouTube-Shorts-Editor
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Clean YouTube Shorts Editor
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Animate a Lettuce-Led Presentation
-
-Link: https://www.freelancer.com/projects/2d-animation/Animate-Lettuce-Led-Presentation
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Animate a Lettuce-Led Presentation
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cinematic S-Log3 Wedding Color Grade
-
-Link: https://www.freelancer.com/projects/color-grading/Cinematic-Log-Wedding-Color-Grade
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic S-Log3 Wedding Color Grade
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Brand 50 Videos and Create Reels
 
 Link: https://www.freelancer.com/projects/sound-design/Brand-Videos-Create-Reels
@@ -968,6 +942,58 @@ Best regards
 
 ---
 
+## Personal Instagram Reels Editing
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Personal-Instagram-Reels-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Personal Instagram Reels Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Long-Term Product Photographer, Videographer & Video Editor (Egypt-based), for a wooden furniture brand
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Long-Term-Product-Photographer
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Long-Term Product Photographer, Videographer & Video Editor (Egypt-based), for a wooden furniture brand
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Dynamic Business Video Editing
 
 Link: https://www.freelancer.com/projects/av-editing/Dynamic-Business-Video-Editing
@@ -979,58 +1005,6 @@ Description:
 Hello,
 
 I reviewed your project: Dynamic Business Video Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Drive E-commerce Sales with Meta Ads
-
-Link: https://www.freelancer.com/projects/digital-marketing/Drive-commerce-Sales-with-Meta
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Drive E-commerce Sales with Meta Ads
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Bilingual Webinar Host Needed
-
-Link: https://www.freelancer.com/projects/public-speaking/Bilingual-Webinar-Host-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Bilingual Webinar Host Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
