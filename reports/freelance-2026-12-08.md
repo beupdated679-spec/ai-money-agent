@@ -6,9 +6,9 @@ Jobs found: 53
 
 ---
 
-## Build Industrial AI IoT Intelligence Platform
+## Online High School Chemistry Tutoring
 
-Link: https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence
+Link: https://www.freelancer.com/projects/academic-writing/Online-High-School-Chemistry-Tutoring
 
 Description: 
 
@@ -16,7 +16,137 @@ Description:
 
 Hello,
 
-I reviewed your project: Build Industrial AI IoT Intelligence Platform
+I reviewed your project: Online High School Chemistry Tutoring
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## 3D Game Developer
+
+Link: https://www.freelancer.com/projects/game-development/Game-Developer-40856809
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: 3D Game Developer
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Entry Level YouTube Editor Required for New Channel
+
+Link: https://www.freelancer.com/projects/video-editing/Entry-Level-YouTube-Editor-Required
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Entry Level YouTube Editor Required for New Channel
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Test Autodesk Inventor Add-In Usability
+
+Link: https://www.freelancer.com/projects/autodesk-inventor/Test-Autodesk-Inventor-Add-Usability
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Test Autodesk Inventor Add-In Usability
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Build Immigration Firm Wikidata Profile
+
+Link: https://www.freelancer.com/projects/legal-research/Build-Immigration-Firm-Wikidata-Profile
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Build Immigration Firm Wikidata Profile
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Malay Course Tester Needed -- 2
+
+Link: https://www.freelancer.com/projects/testing-qa/Malay-Course-Tester-Needed
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Malay Course Tester Needed -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -43,6 +173,58 @@ Description:
 Hello,
 
 I reviewed your project: Detailed Sump Pump 3D Models (3ds Max 2020 files with V-Ray)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Malay Course Tester Needed
+
+Link: https://www.freelancer.com/projects/user-experience-research/Malay-Course-Tester-Needed
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Malay Course Tester Needed
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Build Industrial AI IoT Intelligence Platform
+
+Link: https://www.freelancer.com/projects/computer-vision/Build-Industrial-IoT-Intelligence
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Build Industrial AI IoT Intelligence Platform
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -329,188 +511,6 @@ Description:
 Hello,
 
 I reviewed your project: Virtual Companion Booking Platform
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## TikTok Sales Video Scripts
-
-Link: https://www.freelancer.com/projects/content-writing/TikTok-Sales-Video-Scripts
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: TikTok Sales Video Scripts
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Freelancers with International Client Experience Needed for a Short Research Interview
-
-Link: https://www.freelancer.com/projects/website-development/Freelancers-with-International-Client
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Freelancers with International Client Experience Needed for a Short Research Interview
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Specjaliści marketingu dla BRUK SA
-
-Link: https://www.freelancer.com/projects/graphic-design/Specjali-marketingu-dla-BRUK
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Specjaliści marketingu dla BRUK SA
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cinematic Vlog Edit
-
-Link: https://www.freelancer.com/projects/color-grading/Cinematic-Vlog-Edit
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic Vlog Edit
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cinematic Vlog Edit -- 2
-
-Link: https://www.freelancer.com/projects/color-grading/Cinematic-Vlog-Edit-40856560
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic Vlog Edit -- 2
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Verify certificate at St. Franziskus Hospital
-
-Link: https://www.freelancer.com/projects/photography/Verify-certificate-Franziskus-Hospital
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Verify certificate at St. Franziskus Hospital
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cinematic Sunset Reel Edit
-
-Link: https://www.freelancer.com/projects/color-grading/Cinematic-Sunset-Reel-Edit
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic Sunset Reel Edit
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +968,9 @@ Best regards
 
 ---
 
-## Cartoon YouTube Stories Animation
+## TikTok Sales Video Scripts
 
-Link: https://www.freelancer.com/projects/2d-animation/Cartoon-YouTube-Stories-Animation
+Link: https://www.freelancer.com/projects/content-writing/TikTok-Sales-Video-Scripts
 
 Description: 
 
@@ -978,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cartoon YouTube Stories Animation
+I reviewed your project: TikTok Sales Video Scripts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +994,9 @@ Best regards
 
 ---
 
-## Wikipedia Page Creation for Company
+## Freelancers with International Client Experience Needed for a Short Research Interview
 
-Link: https://www.freelancer.com/projects/content-writing/Wikipedia-Page-Creation-for-Company-40856521
+Link: https://www.freelancer.com/projects/website-development/Freelancers-with-International-Client
 
 Description: 
 
@@ -1004,7 +1004,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Wikipedia Page Creation for Company
+I reviewed your project: Freelancers with International Client Experience Needed for a Short Research Interview
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Specjaliści marketingu dla BRUK SA
+
+Link: https://www.freelancer.com/projects/graphic-design/Specjali-marketingu-dla-BRUK
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Specjaliści marketingu dla BRUK SA
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1031,6 +1057,58 @@ Description:
 Hello,
 
 I reviewed your project: Drive Matrimony/Wedding App Installs in Tamil
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Cinematic Vlog Edit
+
+Link: https://www.freelancer.com/projects/color-grading/Cinematic-Vlog-Edit
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic Vlog Edit
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Cinematic Vlog Edit -- 2
+
+Link: https://www.freelancer.com/projects/color-grading/Cinematic-Vlog-Edit-40856560
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic Vlog Edit -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1239,84 +1317,6 @@ Description:
 Hello,
 
 I reviewed your project: Bike and Car Background Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Test Autodesk Inventor Add-In Usability
-
-Link: https://www.freelancer.com/projects/autodesk-inventor/Test-Autodesk-Inventor-Add-Usability
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Test Autodesk Inventor Add-In Usability
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Fix UiCore Footer Elementor Loading
-
-Link: https://www.freelancer.com/projects/elementor/Fix-UiCore-Footer-Elementor-Loading
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Fix UiCore Footer Elementor Loading
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Edit Fast-Paced Naruto Gaming Clips
-
-Link: https://www.freelancer.com/projects/animation/Edit-Fast-Paced-Naruto-Gaming
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Edit Fast-Paced Naruto Gaming Clips
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
