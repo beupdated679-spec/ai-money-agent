@@ -2,13 +2,13 @@
 
 Date: 2026-12-09
 
-Jobs found: 49
+Jobs found: 50
 
 ---
 
-## Hat Hair Removal Photo Edit
+## URGENT - Trade Show Promotional Video
 
-Link: https://www.freelancer.com/projects/graphic-design/Hat-Hair-Removal-Photo-Edit
+Link: https://www.freelancer.com/projects/motion-graphics/URGENT-Trade-Show-Promotional-Video
 
 Description: 
 
@@ -16,7 +16,85 @@ Description:
 
 Hello,
 
-I reviewed your project: Hat Hair Removal Photo Edit
+I reviewed your project: URGENT - Trade Show Promotional Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Social Media Marketer for CELPIPBRO Web App (Reels + Regular Posts)
+
+Link: https://www.freelancer.com/projects/video-editing/Social-Media-Marketer-for-CELPIPBRO
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Social Media Marketer for CELPIPBRO Web App (Reels + Regular Posts)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Resume and Cover Letter Support
+
+Link: https://www.freelancer.com/projects/content-writing/Resume-Cover-Letter-Support
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Resume and Cover Letter Support
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Cinematic Manhwa Pilot Episode
+
+Link: https://www.freelancer.com/projects/ai-animation/Cinematic-Manhwa-Pilot-Episode
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic Manhwa Pilot Episode
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -433,84 +511,6 @@ Description:
 Hello,
 
 I reviewed your project: Google Play testers: group of 12-15 (TV with Play Store + phones), 14 days
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Time Crisis Parody Video Edit
-
-Link: https://www.freelancer.com/projects/video-post-editing/Time-Crisis-Parody-Video-Edit
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Time Crisis Parody Video Edit
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Create 3D Jungle Treasure Cartoon
-
-Link: https://www.freelancer.com/projects/3d-animation/Create-Jungle-Treasure-Cartoon
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Create 3D Jungle Treasure Cartoon
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Polished Interview Video Editing
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Polished-Interview-Video-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Polished Interview Video Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +994,9 @@ Best regards
 
 ---
 
-## Promote Ghumoopedia Travel Social Profiles
+## Time Crisis Parody Video Edit
 
-Link: https://www.freelancer.com/projects/instagram-marketing/Promote-Ghumoopedia-Travel-Social
+Link: https://www.freelancer.com/projects/video-post-editing/Time-Crisis-Parody-Video-Edit
 
 Description: 
 
@@ -1004,7 +1004,59 @@ Description:
 
 Hello,
 
-I reviewed your project: Promote Ghumoopedia Travel Social Profiles
+I reviewed your project: Time Crisis Parody Video Edit
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Create 3D Jungle Treasure Cartoon
+
+Link: https://www.freelancer.com/projects/3d-animation/Create-Jungle-Treasure-Cartoon
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Create 3D Jungle Treasure Cartoon
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Polished Interview Video Editing
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Polished-Interview-Video-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Polished Interview Video Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1031,58 +1083,6 @@ Description:
 Hello,
 
 I reviewed your project: Smart Content Repurposing for Instagram
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Grow Targeted Instagram Followers for Wedding Video Business -- 2
-
-Link: https://www.freelancer.com/projects/internet-marketing/Grow-Targeted-Instagram-Followers-for
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Grow Targeted Instagram Followers for Wedding Video Business -- 2
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Grow Targeted Instagram Followers for Wedding Video Business
-
-Link: https://www.freelancer.com/projects/instagram-marketing/Grow-Targeted-Instagram-Followers-for
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Grow Targeted Instagram Followers for Wedding Video Business
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1254,9 +1254,9 @@ Best regards
 
 ---
 
-## US-Based Shopify Developer Needed for Graphic Design & Video Editing Business
+## Grow Targeted Instagram Followers for Wedding Video Business -- 2
 
-Link: https://www.freelancer.com/projects/web-design/Based-Shopify-Developer-Needed-for
+Link: https://www.freelancer.com/projects/internet-marketing/Grow-Targeted-Instagram-Followers-for
 
 Description: 
 
@@ -1264,7 +1264,33 @@ Description:
 
 Hello,
 
-I reviewed your project: US-Based Shopify Developer Needed for Graphic Design & Video Editing Business
+I reviewed your project: Grow Targeted Instagram Followers for Wedding Video Business -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Grow Targeted Instagram Followers for Wedding Video Business
+
+Link: https://www.freelancer.com/projects/instagram-marketing/Grow-Targeted-Instagram-Followers-for
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Grow Targeted Instagram Followers for Wedding Video Business
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
