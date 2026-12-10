@@ -2,7 +2,163 @@
 
 Date: 2026-12-10
 
-Jobs found: 44
+Jobs found: 47
+
+---
+
+## Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy. -- 2
+
+Link: https://www.freelancer.com/projects/photography/Azienda-Sanitaria-Territoriale-Macerata-40860113
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Azienda Sanitaria Territoriale di Macerata (AST Macerata / ex-ASUR Marche Area Vasta 3), located at Via Domenico Annibali 31/L, Piediripa di Macerata, 62100, Province of Macerata (MC), Marche, Italy. -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Custom Crypto Exchange with Copy Trading & Admin Profit Control -- 2
+
+Link: https://www.freelancer.com/projects/flutter/Custom-Crypto-Exchange-with-Copy-40860551
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Custom Crypto Exchange with Copy Trading & Admin Profit Control -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Drone Brand Design and Elementor Homepage
+
+Link: https://www.freelancer.com/projects/web-design/Drone-Brand-Design-Elementor-Homepage
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Drone Brand Design and Elementor Homepage
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Family Portraits at Home
+
+Link: https://www.freelancer.com/projects/photo-retouching/Family-Portraits-Home
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Family Portraits at Home
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Create a Drama vedio
+
+Link: https://www.freelancer.com/projects/video-production/Create-Drama-vedio
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Create a Drama vedio
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Elegant 75th Birthday Tribute
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Elegant-Birthday-Tribute
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Elegant 75th Birthday Tribute
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -370,35 +526,9 @@ Best regards
 
 ---
 
-## Nightlife and Travel Video Editor
+## Entrevistadores callejeros para marca de perfumes – Exclusivamente en España
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Nightlife-Travel-Video-Editor
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Nightlife and Travel Video Editor
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Reels Video Editor Needed
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Reels-Video-Editor-Needed
+Link: https://www.freelancer.com/projects/content-creation/Entrevistas-Callejeras-para-Contenido
 
 Description: 
 
@@ -406,85 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Reels Video Editor Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## India-Wide Freelance Photo & Video Network
-
-Link: https://www.freelancer.com/projects/photography/India-Wide-Freelance-Photo-Video
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: India-Wide Freelance Photo & Video Network
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Hire Local Photographers Across India
-
-Link: https://www.freelancer.com/projects/photography/Hire-Local-Photographers-Across-India
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Hire Local Photographers Across India
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Strategic Social Media Content Manager
-
-Link: https://www.freelancer.com/projects/social-media-management/Strategic-Social-Media-Content-Manager
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Strategic Social Media Content Manager
+I reviewed your project: Entrevistadores callejeros para marca de perfumes – Exclusivamente en España
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -511,32 +563,6 @@ Description:
 Hello,
 
 I reviewed your project: Remote Video Editor for MARKETLINK
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Entrevistadores callejeros para marca de perfumes – Exclusivamente en España
-
-Link: https://www.freelancer.com/projects/content-creation/Entrevistas-Callejeras-para-Contenido
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Entrevistadores callejeros para marca de perfumes – Exclusivamente en España
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,6 +1046,58 @@ Best regards
 
 ---
 
+## Nightlife and Travel Video Editor
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Nightlife-Travel-Video-Editor
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Nightlife and Travel Video Editor
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Reels Video Editor Needed
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Reels-Video-Editor-Needed
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Reels Video Editor Needed
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Digital Agency Sales Growth Partner
 
 Link: https://www.freelancer.com/projects/lead-generation/Digital-Agency-Sales-Growth-Partner
@@ -1046,6 +1124,84 @@ Best regards
 
 ---
 
+## India-Wide Freelance Photo & Video Network
+
+Link: https://www.freelancer.com/projects/photography/India-Wide-Freelance-Photo-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: India-Wide Freelance Photo & Video Network
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Hire Local Photographers Across India
+
+Link: https://www.freelancer.com/projects/photography/Hire-Local-Photographers-Across-India
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Hire Local Photographers Across India
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Strategic Social Media Content Manager
+
+Link: https://www.freelancer.com/projects/social-media-management/Strategic-Social-Media-Content-Manager
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Strategic Social Media Content Manager
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Social Media Brand Builder
 
 Link: https://www.freelancer.com/projects/social-media-management/Social-Media-Brand-Builder
@@ -1057,84 +1213,6 @@ Description:
 Hello,
 
 I reviewed your project: Social Media Brand Builder
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## # Senior Full-Stack Developer – Build Approva SaaS Platform
-
-Link: https://www.freelancer.com/projects/full-stack-development/Senior-Full-Stack-Developer-Build
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: # Senior Full-Stack Developer – Build Approva SaaS Platform
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Cost-Effective Speech-to-Text API Research
-
-Link: https://www.freelancer.com/projects/speech-recognition/Cost-Effective-Speech-Text-API
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cost-Effective Speech-to-Text API Research
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Site Verification in Aceh, Indonesia
-
-Link: https://www.freelancer.com/projects/photography/Site-Verification-Aceh-Indonesia
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Site Verification in Aceh, Indonesia
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
