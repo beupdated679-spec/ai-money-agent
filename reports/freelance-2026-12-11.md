@@ -6,9 +6,9 @@ Jobs found: 54
 
 ---
 
-## Grow Banking Tales on YouTube
+## Systematic Review Title/Abstract Screening
 
-Link: https://www.freelancer.com/projects/keyword-research/Grow-Banking-Tales-YouTube
+Link: https://www.freelancer.com/projects/medical-research/Systematic-Review-Title-Abstract
 
 Description: 
 
@@ -16,7 +16,111 @@ Description:
 
 Hello,
 
-I reviewed your project: Grow Banking Tales on YouTube
+I reviewed your project: Systematic Review Title/Abstract Screening
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Elegant Retirement Photo Montage
+
+Link: https://www.freelancer.com/projects/av-editing/Elegant-Retirement-Photo-Montage
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Elegant Retirement Photo Montage
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Urgent PDF Text Updates
+
+Link: https://www.freelancer.com/projects/document-checking/Urgent-PDF-Text-Updates
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Urgent PDF Text Updates
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Punjabi Food Vlog Video Editor
+
+Link: https://www.freelancer.com/projects/color-grading/Punjabi-Food-Vlog-Video-Editor
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Punjabi Food Vlog Video Editor
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Elegant Wedding Reel Creative Package
+
+Link: https://www.freelancer.com/projects/video-editing/Elegant-Wedding-Reel-Creative-Package
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Elegant Wedding Reel Creative Package
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,110 +526,6 @@ Best regards
 
 ---
 
-## EU Supplement Packaging Design Partner
-
-Link: https://www.freelancer.com/projects/3d-modelling/Supplement-Packaging-Design-Partner
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: EU Supplement Packaging Design Partner
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
-
-Link: https://www.freelancer.com/projects/payment-gateway-integration/URGENT-Shopify-Developer-Needed-Hourly
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Custom Mobile Game Engine
-
-Link: https://www.freelancer.com/projects/game-development/Custom-Mobile-Game-Engine
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Custom Mobile Game Engine
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## MD Real Estate Website programming
-
-Link: https://www.freelancer.com/projects/content-management-system/Real-Estate-Website-programming
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: MD Real Estate Website programming
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## SaaS Product-to-YouTube Video Editor
 
 Link: https://www.freelancer.com/projects/video-editing/SaaS-Product-YouTube-Video-Editor
@@ -589,6 +589,32 @@ Description:
 Hello,
 
 I reviewed your project: Organic Growth & SEO Expert Needed on a Monthly Basis (YouTube, Facebook & Instagram)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Grow Banking Tales on YouTube
+
+Link: https://www.freelancer.com/projects/keyword-research/Grow-Banking-Tales-YouTube
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Grow Banking Tales on YouTube
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,9 +1046,9 @@ Best regards
 
 ---
 
-## Model Tattoo Removal
+## EU Supplement Packaging Design Partner
 
-Link: https://www.freelancer.com/projects/image-processing/Model-Tattoo-Removal
+Link: https://www.freelancer.com/projects/3d-modelling/Supplement-Packaging-Design-Partner
 
 Description: 
 
@@ -1030,7 +1056,59 @@ Description:
 
 Hello,
 
-I reviewed your project: Model Tattoo Removal
+I reviewed your project: EU Supplement Packaging Design Partner
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
+
+Link: https://www.freelancer.com/projects/payment-gateway-integration/URGENT-Shopify-Developer-Needed-Hourly
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: URGENT: Shopify Developer Needed (Hourly) for Fashion and Custom Clothing Store, Live by December 23, 2026
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Custom Mobile Game Engine
+
+Link: https://www.freelancer.com/projects/game-development/Custom-Mobile-Game-Engine
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Custom Mobile Game Engine
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1280,84 +1358,6 @@ Best regards
 
 ---
 
-## AI Video Ad Editing Guidance
-
-Link: https://www.freelancer.com/projects/ai-video-editing/Video-Editing-Guidance
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Video Ad Editing Guidance
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Urgent Photo Edit Needed ASAP
-
-Link: https://www.freelancer.com/projects/image-processing/Urgent-Photo-Edit-Needed-ASAP
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Urgent Photo Edit Needed ASAP
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Creative Arabic Content Creator for Instagram Reels & Carousels – Monthly Collaboration
-
-Link: https://www.freelancer.com/projects/content-creation/Creative-Arabic-Content-Creator-for
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Creative Arabic Content Creator for Instagram Reels & Carousels – Monthly Collaboration
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Beginner-Friendly Tech Blog Writers
 
 Link: https://www.freelancer.com/projects/blog-writing/Beginner-Friendly-Tech-Blog-Writers
@@ -1384,9 +1384,9 @@ Best regards
 
 ---
 
-## Build Irisine Multi-Tenant ERP -- 2
+## MD Real Estate Website programming
 
-Link: https://www.freelancer.com/projects/web-development/Build-Irisine-Multi-Tenant-ERP
+Link: https://www.freelancer.com/projects/content-management-system/Real-Estate-Website-programming
 
 Description: 
 
@@ -1394,7 +1394,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Build Irisine Multi-Tenant ERP -- 2
+I reviewed your project: MD Real Estate Website programming
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
