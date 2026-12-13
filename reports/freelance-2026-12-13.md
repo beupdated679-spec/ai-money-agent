@@ -2,7 +2,111 @@
 
 Date: 2026-12-13
 
-Jobs found: 45
+Jobs found: 47
+
+---
+
+## Engagement Photo Editing
+
+Link: https://www.freelancer.com/projects/adobe-photoshop/Engagement-Photo-Editing-40864851
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Engagement Photo Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Hindi Talking Photo Video Creation
+
+Link: https://www.freelancer.com/projects/ai-animation/Hindi-Talking-Photo-Video-Creation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Hindi Talking Photo Video Creation
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Growth Marketing Strategist / Agency for AI English Learning App (Focus on Paid Subscriptions)
+
+Link: https://www.freelancer.com/projects/app-store-optimization/Growth-Marketing-Strategist-Agency-for
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Growth Marketing Strategist / Agency for AI English Learning App (Focus on Paid Subscriptions)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Wedding Photo and Videography
+
+Link: https://www.freelancer.com/projects/cinematography/Wedding-Photo-Videography
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Wedding Photo and Videography
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -422,110 +526,6 @@ Best regards
 
 ---
 
-## Multi-Platform Social Media Automation Bot
-
-Link: https://www.freelancer.com/projects/bot-development/Multi-Platform-Social-Media-Automation
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Multi-Platform Social Media Automation Bot
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Ongoing Multi-Camera Video Editing
-
-Link: https://www.freelancer.com/projects/audio-editing/Ongoing-Multi-Camera-Video-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Ongoing Multi-Camera Video Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Lacrosse Reels Highlight Editing
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Lacrosse-Reels-Highlight-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Lacrosse Reels Highlight Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Wedding Ceremony Video Capture
-
-Link: https://www.freelancer.com/projects/video-editing/Wedding-Ceremony-Video-Capture
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Wedding Ceremony Video Capture
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## EdTech Content Writer for Research-Backed Articles
 
 Link: https://www.freelancer.com/projects/research-writing/EdTech-Content-Writer-for-Research
@@ -563,6 +563,32 @@ Description:
 Hello,
 
 I reviewed your project: Dark Cartoon YouTube Intro Animation
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Multi-Platform Social Media Automation Bot
+
+Link: https://www.freelancer.com/projects/bot-development/Multi-Platform-Social-Media-Automation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Multi-Platform Social Media Automation Bot
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,9 +942,9 @@ Best regards
 
 ---
 
-## Create Nexrall AI Promo Video
+## Montaje Emotivo para Cumpleaños Sorpresa
 
-Link: https://www.freelancer.com/projects/motion-graphics/Create-Nexrall-Promo-Video
+Link: https://www.freelancer.com/projects/video-production/Montaje-Emotivo-para-Cumplea-Sorpresa
 
 Description: 
 
@@ -926,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create Nexrall AI Promo Video
+I reviewed your project: Montaje Emotivo para Cumpleaños Sorpresa
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +994,9 @@ Best regards
 
 ---
 
-## Chemistry Educational Content Creation
+## Ongoing Multi-Camera Video Editing
 
-Link: https://www.freelancer.com/projects/academic-writing/Chemistry-Educational-Content-Creation
+Link: https://www.freelancer.com/projects/audio-editing/Ongoing-Multi-Camera-Video-Editing
 
 Description: 
 
@@ -978,7 +1004,59 @@ Description:
 
 Hello,
 
-I reviewed your project: Chemistry Educational Content Creation
+I reviewed your project: Ongoing Multi-Camera Video Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Lacrosse Reels Highlight Editing
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Lacrosse-Reels-Highlight-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Lacrosse Reels Highlight Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Wedding Ceremony Video Capture
+
+Link: https://www.freelancer.com/projects/video-editing/Wedding-Ceremony-Video-Capture
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Wedding Ceremony Video Capture
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1124,35 +1202,9 @@ Best regards
 
 ---
 
-## Calling marketers, finance creators, and trading educators
+## mobile app and website for special education classroom educational program
 
-Link: https://www.freelancer.com/projects/affiliate-marketing/Calling-marketers-finance-creators
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Calling marketers, finance creators, and trading educators
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI WhatsApp & Instagram Sales Agent for a Fashion Store (with MCP)
-
-Link: https://www.freelancer.com/projects/ai-chatbot-development/WhatsApp-Instagram-Sales-Agent-for
+Link: https://www.freelancer.com/projects/full-stack-development/mobile-app-website-for-special
 
 Description: 
 
@@ -1160,7 +1212,7 @@ Description:
 
 Hello,
 
-I reviewed your project: AI WhatsApp & Instagram Sales Agent for a Fashion Store (with MCP)
+I reviewed your project: mobile app and website for special education classroom educational program
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
