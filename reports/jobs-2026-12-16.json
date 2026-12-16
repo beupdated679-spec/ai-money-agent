@@ -38,8 +38,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 162,
-      "bid_avg": 72.93820987654321,
+      "bid_count": 167,
+      "bid_avg": 73.08976047904191,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -178,7 +178,7 @@
       "code": "AUD",
       "sign": "$",
       "name": "Australian Dollar",
-      "exchange_rate": 0.642567,
+      "exchange_rate": 0.642529,
       "country": "AU",
       "is_external": false,
       "is_escrowcom_supported": true
@@ -205,8 +205,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 68,
-      "bid_avg": 337.3998529411765,
+      "bid_count": 79,
+      "bid_avg": 328.5846835443038,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -539,8 +539,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 104,
-      "bid_avg": 69.40384615384616,
+      "bid_count": 107,
+      "bid_avg": 68.48598130841121,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -679,7 +679,7 @@
       "code": "CAD",
       "sign": "$",
       "name": "Canadian Dollar",
-      "exchange_rate": 0.693373,
+      "exchange_rate": 0.693299,
       "country": "CA",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -706,8 +706,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 84,
-      "bid_avg": 3371.289523809524,
+      "bid_count": 88,
+      "bid_avg": 3354.4127272727274,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -1040,8 +1040,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 41,
-      "bid_avg": 372.780487804878,
+      "bid_count": 42,
+      "bid_avg": 369.85714285714283,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -1180,7 +1180,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -1347,7 +1347,7 @@
       "code": "GBP",
       "sign": "£",
       "name": "British Pounds",
-      "exchange_rate": 1.283628,
+      "exchange_rate": 1.283557,
       "country": "UK",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -1547,8 +1547,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 173,
-      "bid_avg": 13.99942196531792,
+      "bid_count": 177,
+      "bid_avg": 13.9090395480226,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -1881,8 +1881,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 75,
-      "bid_avg": 421.0465333333333,
+      "bid_count": 79,
+      "bid_avg": 420.46189873417717,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -2021,7 +2021,7 @@
       "code": "EUR",
       "sign": "€",
       "name": "Euro",
-      "exchange_rate": 1.076041,
+      "exchange_rate": 1.076085,
       "country": "EU",
       "is_external": false,
       "is_escrowcom_supported": true
@@ -2188,7 +2188,7 @@
       "code": "CAD",
       "sign": "$",
       "name": "Canadian Dollar",
-      "exchange_rate": 0.693373,
+      "exchange_rate": 0.693299,
       "country": "CA",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -2361,7 +2361,7 @@
       "code": "CAD",
       "sign": "$",
       "name": "Canadian Dollar",
-      "exchange_rate": 0.693373,
+      "exchange_rate": 0.693299,
       "country": "CA",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -2528,7 +2528,7 @@
       "code": "EUR",
       "sign": "€",
       "name": "Euro",
-      "exchange_rate": 1.076041,
+      "exchange_rate": 1.076085,
       "country": "EU",
       "is_external": false,
       "is_escrowcom_supported": true
@@ -2695,7 +2695,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -2722,8 +2722,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 75,
-      "bid_avg": 5925.986666666667,
+      "bid_count": 78,
+      "bid_avg": 5967.294871794872,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -2889,8 +2889,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 106,
-      "bid_avg": 99.29245283018868,
+      "bid_count": 107,
+      "bid_avg": 98.83177570093459,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -3223,8 +3223,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 110,
-      "bid_avg": 13663.89090909091,
+      "bid_count": 112,
+      "bid_avg": 13652.035714285714,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -3363,7 +3363,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -3530,7 +3530,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -4031,7 +4031,7 @@
       "code": "GBP",
       "sign": "£",
       "name": "British Pounds",
-      "exchange_rate": 1.283628,
+      "exchange_rate": 1.283557,
       "country": "UK",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -4058,8 +4058,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 73,
-      "bid_avg": 22.835479452054795,
+      "bid_count": 74,
+      "bid_avg": 22.729594594594595,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -4198,7 +4198,7 @@
       "code": "EUR",
       "sign": "€",
       "name": "Euro",
-      "exchange_rate": 1.076041,
+      "exchange_rate": 1.076085,
       "country": "EU",
       "is_external": false,
       "is_escrowcom_supported": true
@@ -4398,8 +4398,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 100,
-      "bid_avg": 352.81300000000005,
+      "bid_count": 101,
+      "bid_avg": 352.68613861386143,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -4538,7 +4538,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -4566,7 +4566,7 @@
     "active_prepaid_milestone": null,
     "bid_stats": {
       "bid_count": 7,
-      "bid_avg": 3500.0,
+      "bid_avg": 3357.1428571428573,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -4705,7 +4705,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -4732,8 +4732,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 31,
-      "bid_avg": 1013.0322580645161,
+      "bid_count": 32,
+      "bid_avg": 1014.1875,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -4872,7 +4872,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -5039,7 +5039,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -5066,8 +5066,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 61,
-      "bid_avg": 5353.606557377049,
+      "bid_count": 62,
+      "bid_avg": 5315.645161290323,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -5540,7 +5540,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -5874,7 +5874,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -6041,7 +6041,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -6208,7 +6208,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -6235,8 +6235,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 44,
-      "bid_avg": 17514.863636363636,
+      "bid_count": 45,
+      "bid_avg": 17681.2,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -6375,7 +6375,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -6569,8 +6569,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 39,
-      "bid_avg": 874.0,
+      "bid_count": 42,
+      "bid_avg": 876.452380952381,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
@@ -6882,7 +6882,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -7049,7 +7049,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -7216,7 +7216,7 @@
       "code": "INR",
       "sign": "₹",
       "name": "Indian Rupee",
-      "exchange_rate": 0.010868,
+      "exchange_rate": 0.010869,
       "country": "IN",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -7550,7 +7550,7 @@
       "code": "GBP",
       "sign": "£",
       "name": "British Pounds",
-      "exchange_rate": 1.283628,
+      "exchange_rate": 1.283557,
       "country": "UK",
       "is_external": false,
       "is_escrowcom_supported": false
@@ -7744,8 +7744,8 @@
     "assisted": null,
     "active_prepaid_milestone": null,
     "bid_stats": {
-      "bid_count": 48,
-      "bid_avg": 309.7083333333333,
+      "bid_count": 50,
+      "bid_avg": 307.32,
       "min_amount": null,
       "max_amount": null,
       "min_period": null,
