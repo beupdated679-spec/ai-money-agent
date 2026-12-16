@@ -6,6 +6,32 @@ Jobs found: 40
 
 ---
 
+## Enhance NYC Rockefeller Tree Photo -- 2
+
+Link: https://www.freelancer.com/projects/image-processing/Enhance-NYC-Rockefeller-Tree-Photo-40870034
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Enhance NYC Rockefeller Tree Photo -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Need video editor permanently
 
 Link: https://www.freelancer.com/projects/social-media-marketing/Need-video-editor-permanently
@@ -43,32 +69,6 @@ Description:
 Hello,
 
 I reviewed your project: Engaging YouTube Thumbnail Design
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Interactive Nail Art Masterclass Development -- 2
-
-Link: https://www.freelancer.com/projects/elearning/Interactive-Nail-Art-Masterclass
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Interactive Nail Art Masterclass Development -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,9 +1020,9 @@ Best regards
 
 ---
 
-## Product Photoshoot for Beauty and Home
+## Vox-Style Finance TikTok Videos
 
-Link: https://www.freelancer.com/projects/product-photography/Product-Photoshoot-for-Beauty-Home
+Link: https://www.freelancer.com/projects/content-creation/Vox-Style-Finance-TikTok-Videos
 
 Description: 
 
@@ -1030,7 +1030,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Product Photoshoot for Beauty and Home
+I reviewed your project: Vox-Style Finance TikTok Videos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
