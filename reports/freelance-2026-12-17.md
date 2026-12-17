@@ -2,7 +2,111 @@
 
 Date: 2026-12-17
 
-Jobs found: 50
+Jobs found: 48
+
+---
+
+## Industrial ESP32 PCB Design Validation & optimization -- 2
+
+Link: https://www.freelancer.com/projects/electrical-engineering/Industrial-ESP-PCB-Design-Validation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Industrial ESP32 PCB Design Validation & optimization -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## ESP32 Industrial PCB Design Validation & optimization
+
+Link: https://www.freelancer.com/projects/electrical-engineering/ESP-Industrial-PCB-Design-Validation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: ESP32 Industrial PCB Design Validation & optimization
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Local Field Market Researcher (Nairobi Residents Only) – Bed Sheets & Towels
+
+Link: https://www.freelancer.com/projects/field-research/Local-Field-Market-Researcher-Nairobi
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Local Field Market Researcher (Nairobi Residents Only) – Bed Sheets & Towels
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Create High-Converting RS-CIT Reels
+
+Link: https://www.freelancer.com/projects/video-editing/Create-High-Converting-CIT-Reels
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Create High-Converting RS-CIT Reels
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -422,9 +526,9 @@ Best regards
 
 ---
 
-## Site Verification Needed in Bologna, Italy
+## Promote a Telegram card game - pay per active player
 
-Link: https://www.freelancer.com/projects/photography/Site-Verification-Needed-Bologna-Italy
+Link: https://www.freelancer.com/projects/marketing/Promote-Telegram-card-game-pay
 
 Description: 
 
@@ -432,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Site Verification Needed in Bologna, Italy
+I reviewed your project: Promote a Telegram card game - pay per active player
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -448,35 +552,9 @@ Best regards
 
 ---
 
-## Premium Banking Consultant Promo Video
+## Transcribe and Translate YouTube Videos
 
-Link: https://www.freelancer.com/projects/video-production/Premium-Banking-Consultant-Promo-Video
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Premium Banking Consultant Promo Video
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Engaging Instagram Reels Editing
-
-Link: https://www.freelancer.com/projects/instagram-marketing/Engaging-Instagram-Reels-Editing
+Link: https://www.freelancer.com/projects/english-translation/Transcribe-Translate-YouTube-Videos
 
 Description: 
 
@@ -484,33 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Engaging Instagram Reels Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Experienced Phone Sales Closer Needed – Luxury Handmade Rugs (US Warm Leads)
-
-Link: https://www.freelancer.com/projects/customer-service/Experienced-Phone-Sales-Closer-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Experienced Phone Sales Closer Needed – Luxury Handmade Rugs (US Warm Leads)
+I reviewed your project: Transcribe and Translate YouTube Videos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,35 +968,9 @@ Best regards
 
 ---
 
-## Video editor needed for USA audience
+## Site Verification Needed in Bologna, Italy
 
-Link: https://www.freelancer.com/projects/youtube/Video-editor-needed-for-USA
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Video editor needed for USA audience
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## YouTube Stick Figure Animation Creator – Full Video Production
-
-Link: https://www.freelancer.com/projects/voice-over/YouTube-Stick-Figure-Animation-Creator
+Link: https://www.freelancer.com/projects/photography/Site-Verification-Needed-Bologna-Italy
 
 Description: 
 
@@ -952,33 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Stick Figure Animation Creator – Full Video Production
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## YouTube Video Editing Needed -- 3
-
-Link: https://www.freelancer.com/projects/youtube-video-editing/YouTube-Video-Editing-Needed-40870196
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: YouTube Video Editing Needed -- 3
+I reviewed your project: Site Verification Needed in Bologna, Italy
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,9 +1020,9 @@ Best regards
 
 ---
 
-## Company Sourcing in Hathazari, Chattogram (Chittagong), Bangladesh
+## Engaging Instagram Reels Editing
 
-Link: https://www.freelancer.com/projects/photography/Company-Sourcing-Hathazari-Chattogram
+Link: https://www.freelancer.com/projects/instagram-marketing/Engaging-Instagram-Reels-Editing
 
 Description: 
 
@@ -1030,7 +1030,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Company Sourcing in Hathazari, Chattogram (Chittagong), Bangladesh
+I reviewed your project: Engaging Instagram Reels Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1228,35 +1228,9 @@ Best regards
 
 ---
 
-## Convert PDF to Editable Word
+## Grow Instagram and LinkedIn Presence
 
-Link: https://www.freelancer.com/projects/microsoft-word/Convert-PDF-Editable-Word-40870896
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Convert PDF to Editable Word
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Professional Short-Form Reel Editing
-
-Link: https://www.freelancer.com/projects/sound-design/Professional-Short-Form-Reel-Editing
+Link: https://www.freelancer.com/projects/content-creation/Grow-Instagram-LinkedIn-Presence
 
 Description: 
 
@@ -1264,33 +1238,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Professional Short-Form Reel Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Verify degree Credentials
-
-Link: https://www.freelancer.com/projects/compliance/Verify-degree-Credentials
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Verify degree Credentials
+I reviewed your project: Grow Instagram and LinkedIn Presence
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
