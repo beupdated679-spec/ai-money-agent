@@ -6,6 +6,110 @@ Jobs found: 39
 
 ---
 
+## ESP32 Camera and Voice Hub Prototype
+
+Link: https://www.freelancer.com/projects/embedded-systems/ESP-Camera-Voice-Hub-Prototype
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: ESP32 Camera and Voice Hub Prototype
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Cinematic YouTube Video Editing
+
+Link: https://www.freelancer.com/projects/cinematography/Cinematic-YouTube-Video-Editing-40876184
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic YouTube Video Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## 3D Educational Videos for Kids
+
+Link: https://www.freelancer.com/projects/video-production/Educational-Videos-for-Kids
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: 3D Educational Videos for Kids
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Performance Marketing Specialist – Saudi Market | Meta, Google, TikTok & Snapchat Ads
+
+Link: https://www.freelancer.com/projects/google-ads/Performance-Marketing-Specialist-Saudi
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Performance Marketing Specialist – Saudi Market | Meta, Google, TikTok & Snapchat Ads
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Create a Design Plan
 
 Link: https://www.freelancer.com/projects/design/Create-Design-Plan
@@ -422,9 +526,9 @@ Best regards
 
 ---
 
-## Aviation Documentary Video Sample
+## YouTube Partner Program Eligibility Review
 
-Link: https://www.freelancer.com/projects/voice-over/Aviation-Documentary-Video-Sample
+Link: https://www.freelancer.com/projects/youtube/YouTube-Partner-Program-Eligibility
 
 Description: 
 
@@ -432,7 +536,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Aviation Documentary Video Sample
+I reviewed your project: YouTube Partner Program Eligibility Review
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Professional Graphic Design & Social Media Branding Services
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Professional-Graphic-Design-Social-Media
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Professional Graphic Design & Social Media Branding Services
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -459,58 +589,6 @@ Description:
 Hello,
 
 I reviewed your project: Clean Talking-Head Video Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Bilingual Healthcare Social Media Manager
-
-Link: https://www.freelancer.com/projects/social-media-management/Bilingual-Healthcare-Social-Media
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Bilingual Healthcare Social Media Manager
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Dutch Ghostwriter for Management Book Series
-
-Link: https://www.freelancer.com/projects/book-writing/Dutch-Ghostwriter-for-Management-Book
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Dutch Ghostwriter for Management Book Series
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -786,9 +864,9 @@ Best regards
 
 ---
 
-## Engaging Multi-Theme Reels Creation
+## Aviation Documentary Video Sample
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Engaging-Multi-Theme-Reels-Creation
+Link: https://www.freelancer.com/projects/voice-over/Aviation-Documentary-Video-Sample
 
 Description: 
 
@@ -796,7 +874,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Engaging Multi-Theme Reels Creation
+I reviewed your project: Aviation Documentary Video Sample
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -812,35 +890,9 @@ Best regards
 
 ---
 
-## Social Media Manager & Video Content Creator for Las Vegas Delivery Service (Instagram, Facebook, YouTube)
+## Bilingual Healthcare Social Media Manager
 
-Link: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Video-Content-40875567
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Social Media Manager & Video Content Creator for Las Vegas Delivery Service (Instagram, Facebook, YouTube)
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Video Documental Rival Atlético Nacional
-
-Link: https://www.freelancer.com/projects/ai-voiceover/Video-Documental-Rival-Atl-tico
+Link: https://www.freelancer.com/projects/social-media-management/Bilingual-Healthcare-Social-Media
 
 Description: 
 
@@ -848,85 +900,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Video Documental Rival Atlético Nacional
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## High-Energy Aviation Video Editor
-
-Link: https://www.freelancer.com/projects/av-editing/High-Energy-Aviation-Video-Editor
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: High-Energy Aviation Video Editor
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Funny Shark Kisses Dinosaur Animation
-
-Link: https://www.freelancer.com/projects/2d-animation/Funny-Shark-Kisses-Dinosaur-Animation
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Funny Shark Kisses Dinosaur Animation
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Video Creator for B2B Short-Form Ads (Real Shoot + AI)
-
-Link: https://www.freelancer.com/projects/video-services/Video-Creator-for-Short-Form
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Video Creator for B2B Short-Form Ads (Real Shoot + AI)
+I reviewed your project: Bilingual Healthcare Social Media Manager
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +942,9 @@ Best regards
 
 ---
 
-## Divit editing 1
+## Dutch Ghostwriter for Management Book Series
 
-Link: https://www.freelancer.com/projects/video-post-editing/Divit-editing
+Link: https://www.freelancer.com/projects/book-writing/Dutch-Ghostwriter-for-Management-Book
 
 Description: 
 
@@ -978,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Divit editing 1
+I reviewed your project: Dutch Ghostwriter for Management Book Series
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +968,9 @@ Best regards
 
 ---
 
-## Cinematic Birthday Video Creation
+## Video Creator for B2B Short-Form Ads (Real Shoot + AI)
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Cinematic-Birthday-Video-Creation-40875889
+Link: https://www.freelancer.com/projects/video-services/Video-Creator-for-Short-Form
 
 Description: 
 
@@ -1004,7 +978,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Birthday Video Creation
+I reviewed your project: Video Creator for B2B Short-Form Ads (Real Shoot + AI)
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Divit editing 1
+
+Link: https://www.freelancer.com/projects/video-post-editing/Divit-editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Divit editing 1
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
