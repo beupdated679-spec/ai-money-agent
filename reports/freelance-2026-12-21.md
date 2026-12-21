@@ -1,14 +1,14 @@
 # Freelance Opportunities
 
-Date: 2026-12-20
+Date: 2026-12-21
 
-Jobs found: 39
+Jobs found: 42
 
 ---
 
-## Create a Design Plan
+## Remote Producer for Weekly Podcast
 
-Link: https://www.freelancer.com/projects/design/Create-Design-Plan
+Link: https://www.freelancer.com/projects/video-production/Remote-Producer-for-Weekly-Podcast
 
 Description: 
 
@@ -16,7 +16,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create a Design Plan
+I reviewed your project: Remote Producer for Weekly Podcast
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -32,9 +32,9 @@ Best regards
 
 ---
 
-## YouTube Shorts Video Editor -- 2
+## Digital Growth for Driving School Website
 
-Link: https://www.freelancer.com/projects/youtube/YouTube-Shorts-Video-Editor-40876132
+Link: https://www.freelancer.com/projects/seo/Digital-Growth-for-Driving-School
 
 Description: 
 
@@ -42,7 +42,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Shorts Video Editor -- 2
+I reviewed your project: Digital Growth for Driving School Website
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -58,9 +58,9 @@ Best regards
 
 ---
 
-## YouTube Shorts Video Editor
+## Cinematic Wedding Highlights
 
-Link: https://www.freelancer.com/projects/youtube/YouTube-Shorts-Video-Editor-40876131
+Link: https://www.freelancer.com/projects/cinematography/Cinematic-Wedding-Highlights
 
 Description: 
 
@@ -68,7 +68,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Shorts Video Editor
+I reviewed your project: Cinematic Wedding Highlights
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -84,9 +84,9 @@ Best regards
 
 ---
 
-## Edit Personal Daily-Life Vlogs
+## Real Estate Brand
 
-Link: https://www.freelancer.com/projects/youtube/Edit-Personal-Daily-Life-Vlogs
+Link: https://www.freelancer.com/projects/branding/Real-Estate-Brand
 
 Description: 
 
@@ -94,7 +94,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Personal Daily-Life Vlogs
+I reviewed your project: Real Estate Brand
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -110,9 +110,9 @@ Best regards
 
 ---
 
-## Brand-Building Promotional Video Edit -- 2
+## High-Energy Car Modification Video
 
-Link: https://www.freelancer.com/projects/av-editing/Brand-Building-Promotional-Video-Edit-40876111
+Link: https://www.freelancer.com/projects/after-effects/High-Energy-Car-Modification-Video
 
 Description: 
 
@@ -120,7 +120,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Brand-Building Promotional Video Edit -- 2
+I reviewed your project: High-Energy Car Modification Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -136,9 +136,9 @@ Best regards
 
 ---
 
-## Cinematic Aviation Sample Edit -- 2
+## Experienced GreenRope CRM Specialist Needed to Finalize Email Workflow & Opt-In (Nonprofit / Quick Task) -- 2
 
-Link: https://www.freelancer.com/projects/cinematography/Cinematic-Aviation-Sample-Edit-40876102
+Link: https://www.freelancer.com/projects/php/Experienced-GreenRope-CRM-Specialist
 
 Description: 
 
@@ -146,7 +146,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Aviation Sample Edit -- 2
+I reviewed your project: Experienced GreenRope CRM Specialist Needed to Finalize Email Workflow & Opt-In (Nonprofit / Quick Task) -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -162,9 +162,9 @@ Best regards
 
 ---
 
-## Local News App Development
+## Video Editing -- 7
 
-Link: https://www.freelancer.com/projects/video-streaming/Local-News-App-Development
+Link: https://www.freelancer.com/projects/audio-editing/Video-Editing-40877725
 
 Description: 
 
@@ -172,7 +172,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Local News App Development
+I reviewed your project: Video Editing -- 7
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -188,9 +188,9 @@ Best regards
 
 ---
 
-## Funny Gaming YouTube Thumbnail
+## Hindi Indian Mythology Shorts
 
-Link: https://www.freelancer.com/projects/2d-animation/Funny-Gaming-YouTube-Thumbnail
+Link: https://www.freelancer.com/projects/video-editing/Hindi-Indian-Mythology-Shorts
 
 Description: 
 
@@ -198,7 +198,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Funny Gaming YouTube Thumbnail
+I reviewed your project: Hindi Indian Mythology Shorts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -214,9 +214,9 @@ Best regards
 
 ---
 
-## Podcast Editing and Viral Reels
+## Site Verification in Prague, Czech Republic
 
-Link: https://www.freelancer.com/projects/podcast-editing/Podcast-Editing-Viral-Reels
+Link: https://www.freelancer.com/projects/inspections/Site-Verification-Prague-Czech-Republic
 
 Description: 
 
@@ -224,7 +224,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Podcast Editing and Viral Reels
+I reviewed your project: Site Verification in Prague, Czech Republic
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -240,9 +240,9 @@ Best regards
 
 ---
 
-## Edit Engaging Short-Form Videos
+## Monetize AI Video Content
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Edit-Engaging-Short-Form-Videos
+Link: https://www.freelancer.com/projects/content-strategy/Monetize-Video-Content
 
 Description: 
 
@@ -250,7 +250,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Engaging Short-Form Videos
+I reviewed your project: Monetize AI Video Content
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -266,9 +266,9 @@ Best regards
 
 ---
 
-## Content Writing and Editing
+## Verification task at American International University West Africa (College of Nursing / Health Science Campus)
 
-Link: https://www.freelancer.com/projects/content-development/Content-Writing-Editing
+Link: https://www.freelancer.com/projects/photography/Verification-task-American-International
 
 Description: 
 
@@ -276,7 +276,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Content Writing and Editing
+I reviewed your project: Verification task at American International University West Africa (College of Nursing / Health Science Campus)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -292,9 +292,9 @@ Best regards
 
 ---
 
-## Ubah Foto Jadi Animasi 3D
+## Native-level Korean listener — short video review
 
-Link: https://www.freelancer.com/projects/video-editing/Ubah-Foto-Jadi-Animasi
+Link: https://www.freelancer.com/projects/korean-translator/Native-level-Korean-listener-short
 
 Description: 
 
@@ -302,7 +302,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Ubah Foto Jadi Animasi 3D
+I reviewed your project: Native-level Korean listener — short video review
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -318,9 +318,9 @@ Best regards
 
 ---
 
-## Modern Real Estate Content Creation
+## Engaging Instagram Reels Editing
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Modern-Real-Estate-Content-Creation
+Link: https://www.freelancer.com/projects/social-media-marketing/Engaging-Instagram-Reels-Editing-40877695
 
 Description: 
 
@@ -328,7 +328,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Modern Real Estate Content Creation
+I reviewed your project: Engaging Instagram Reels Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -344,9 +344,9 @@ Best regards
 
 ---
 
-## Writing and Editing Support
+## Hindi Comedy Scripts for Social Videos
 
-Link: https://www.freelancer.com/projects/content-writing/Writing-Editing-Support
+Link: https://www.freelancer.com/projects/comedy-writing/Hindi-Comedy-Scripts-for-Social
 
 Description: 
 
@@ -354,7 +354,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Writing and Editing Support
+I reviewed your project: Hindi Comedy Scripts for Social Videos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -370,9 +370,9 @@ Best regards
 
 ---
 
-## Cinematic Aviation Sample Edit
+## Site Verification in Hanoi, Vietnam -- 3
 
-Link: https://www.freelancer.com/projects/cinematography/Cinematic-Aviation-Sample-Edit
+Link: https://www.freelancer.com/projects/photography/Site-Verification-Hanoi-Vietnam-40877668
 
 Description: 
 
@@ -380,7 +380,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Aviation Sample Edit
+I reviewed your project: Site Verification in Hanoi, Vietnam -- 3
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -396,9 +396,9 @@ Best regards
 
 ---
 
-## Edit an Aviation Video Sample
+## Site Verification in Taipei, Taiwan -- 6
 
-Link: https://www.freelancer.com/projects/sound-design/Edit-Aviation-Video-Sample
+Link: https://www.freelancer.com/projects/photography/Site-Verification-Taipei-Taiwan-40877665
 
 Description: 
 
@@ -406,7 +406,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit an Aviation Video Sample
+I reviewed your project: Site Verification in Taipei, Taiwan -- 6
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,9 +422,9 @@ Best regards
 
 ---
 
-## Aviation Documentary Video Sample
+## Luxury Hair Campaign Video Editor
 
-Link: https://www.freelancer.com/projects/voice-over/Aviation-Documentary-Video-Sample
+Link: https://www.freelancer.com/projects/after-effects/Luxury-Hair-Campaign-Video-Editor
 
 Description: 
 
@@ -432,7 +432,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Aviation Documentary Video Sample
+I reviewed your project: Luxury Hair Campaign Video Editor
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -448,9 +448,9 @@ Best regards
 
 ---
 
-## Clean Talking-Head Video Editing
+## Elegant Cinematic Birthday Video
 
-Link: https://www.freelancer.com/projects/youtube/Clean-Talking-Head-Video-Editing
+Link: https://www.freelancer.com/projects/sound-design/Elegant-Cinematic-Birthday-Video
 
 Description: 
 
@@ -458,7 +458,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Clean Talking-Head Video Editing
+I reviewed your project: Elegant Cinematic Birthday Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -474,9 +474,9 @@ Best regards
 
 ---
 
-## Bilingual Healthcare Social Media Manager
+## YouTube Video Editor Needed
 
-Link: https://www.freelancer.com/projects/social-media-management/Bilingual-Healthcare-Social-Media
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877638
 
 Description: 
 
@@ -484,7 +484,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Bilingual Healthcare Social Media Manager
+I reviewed your project: YouTube Video Editor Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -500,9 +500,9 @@ Best regards
 
 ---
 
-## Dutch Ghostwriter for Management Book Series
+## YouTube Video Editor Needed -- 2
 
-Link: https://www.freelancer.com/projects/book-writing/Dutch-Ghostwriter-for-Management-Book
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877639
 
 Description: 
 
@@ -510,7 +510,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Dutch Ghostwriter for Management Book Series
+I reviewed your project: YouTube Video Editor Needed -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -526,9 +526,9 @@ Best regards
 
 ---
 
-## Cinematic Medieval Grant Reels
+## Affiliate Marketers for Fiction E-Books
 
-Link: https://www.freelancer.com/projects/video-production/Cinematic-Medieval-Grant-Reels
+Link: https://www.freelancer.com/projects/affiliate-marketing/Affiliate-Marketers-for-Fiction-Books
 
 Description: 
 
@@ -536,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Medieval Grant Reels
+I reviewed your project: Affiliate Marketers for Fiction E-Books
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -552,9 +552,9 @@ Best regards
 
 ---
 
-## Monetize My New YouTube Channel
+## Part-Time Social Media Promotion Assistant
 
-Link: https://www.freelancer.com/projects/content-strategy/Monetize-New-YouTube-Channel
+Link: https://www.freelancer.com/projects/social-media-management/Part-Time-Social-Media-Promotion
 
 Description: 
 
@@ -562,7 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Monetize My New YouTube Channel
+I reviewed your project: Part-Time Social Media Promotion Assistant
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -578,9 +578,9 @@ Best regards
 
 ---
 
-## Animated Comedy Shorts Creator
+## Social Media Strategist, India based, remote
 
-Link: https://www.freelancer.com/projects/2d-animation/Animated-Comedy-Shorts-Creator
+Link: https://www.freelancer.com/projects/social-media-marketing/Social-Media-Strategist-India-based
 
 Description: 
 
@@ -588,7 +588,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Animated Comedy Shorts Creator
+I reviewed your project: Social Media Strategist, India based, remote
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -604,9 +604,9 @@ Best regards
 
 ---
 
-## Gujarati Cooking Video Editing
+## Clean YouTube Video Editing
 
-Link: https://www.freelancer.com/projects/voice-over/Gujarati-Cooking-Video-Editing
+Link: https://www.freelancer.com/projects/youtube/Clean-YouTube-Video-Editing-40877603
 
 Description: 
 
@@ -614,7 +614,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Gujarati Cooking Video Editing
+I reviewed your project: Clean YouTube Video Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -630,9 +630,9 @@ Best regards
 
 ---
 
-## Cooking Videos Clean Edit
+## Engaging Story Videos for Social Media
 
-Link: https://www.freelancer.com/projects/youtube/Cooking-Videos-Clean-Edit
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Engaging-Story-Videos-for-Social
 
 Description: 
 
@@ -640,7 +640,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cooking Videos Clean Edit
+I reviewed your project: Engaging Story Videos for Social Media
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -656,9 +656,9 @@ Best regards
 
 ---
 
-## Manage Social Media Profiles
+## AI Video Marketing Team Needed for Short-Form Reels
 
-Link: https://www.freelancer.com/projects/social-media-management/Manage-Social-Media-Profiles
+Link: https://www.freelancer.com/projects/ai-video-editing/Video-Marketing-Team-Needed-for
 
 Description: 
 
@@ -666,7 +666,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Manage Social Media Profiles
+I reviewed your project: AI Video Marketing Team Needed for Short-Form Reels
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -682,9 +682,9 @@ Best regards
 
 ---
 
-## Anime Artists & Voice Cast Needed
+## Haunted Horror Story Scripts
 
-Link: https://www.freelancer.com/projects/anime-manga-marketing-promotion/Anime-Artists-Voice-Cast-Needed
+Link: https://www.freelancer.com/projects/script-writing/Haunted-Horror-Story-Scripts
 
 Description: 
 
@@ -692,7 +692,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Anime Artists & Voice Cast Needed
+I reviewed your project: Haunted Horror Story Scripts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -708,9 +708,9 @@ Best regards
 
 ---
 
-## Edit Telugu Mystery Videos
+## YouTube Channel Growth Strategy
 
-Link: https://www.freelancer.com/projects/sound-design/Edit-Telugu-Mystery-Videos
+Link: https://www.freelancer.com/projects/content-strategy/YouTube-Channel-Growth-Strategy-40877376
 
 Description: 
 
@@ -718,7 +718,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Telugu Mystery Videos
+I reviewed your project: YouTube Channel Growth Strategy
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -734,9 +734,9 @@ Best regards
 
 ---
 
-## Edit Step-by-Step Recipe Videos
+## B2B Animated Explainer Video Creation
 
-Link: https://www.freelancer.com/projects/voice-over/Edit-Step-Step-Recipe-Videos
+Link: https://www.freelancer.com/projects/2d-animation-explainer-video/Animated-Explainer-Video-Creation-40877345
 
 Description: 
 
@@ -744,7 +744,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Step-by-Step Recipe Videos
+I reviewed your project: B2B Animated Explainer Video Creation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -760,9 +760,9 @@ Best regards
 
 ---
 
-## Long-Term GTA 6 Raw 4K Gameplay Footage Recorder (PS5 Pro Preferred)
+## Edit High-Energy YouTube Shorts
 
-Link: https://www.freelancer.com/projects/game-testing/Long-Term-GTA-Raw-Gameplay
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Edit-High-Energy-YouTube-Shorts
 
 Description: 
 
@@ -770,7 +770,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Long-Term GTA 6 Raw 4K Gameplay Footage Recorder (PS5 Pro Preferred)
+I reviewed your project: Edit High-Energy YouTube Shorts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -786,9 +786,9 @@ Best regards
 
 ---
 
-## Engaging Multi-Theme Reels Creation
+## Compliant AI Social Media Automation
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Engaging-Multi-Theme-Reels-Creation
+Link: https://www.freelancer.com/projects/ai-automation/Compliant-Social-Media-Automation
 
 Description: 
 
@@ -796,7 +796,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Engaging Multi-Theme Reels Creation
+I reviewed your project: Compliant AI Social Media Automation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -812,9 +812,9 @@ Best regards
 
 ---
 
-## Social Media Manager & Video Content Creator for Las Vegas Delivery Service (Instagram, Facebook, YouTube)
+## Grow Social Media Reach
 
-Link: https://www.freelancer.com/projects/social-media-management/Social-Media-Manager-Video-Content-40875567
+Link: https://www.freelancer.com/projects/social-media-management/Grow-Social-Media-Reach
 
 Description: 
 
@@ -822,7 +822,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Social Media Manager & Video Content Creator for Las Vegas Delivery Service (Instagram, Facebook, YouTube)
+I reviewed your project: Grow Social Media Reach
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -838,9 +838,9 @@ Best regards
 
 ---
 
-## Video Documental Rival Atlético Nacional
+## Video Promosi Shorts yang Menjual -- 2
 
-Link: https://www.freelancer.com/projects/ai-voiceover/Video-Documental-Rival-Atl-tico
+Link: https://www.freelancer.com/projects/video-services/Video-Promosi-Shorts-yang-Menjual
 
 Description: 
 
@@ -848,7 +848,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Video Documental Rival Atlético Nacional
+I reviewed your project: Video Promosi Shorts yang Menjual -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,9 +864,9 @@ Best regards
 
 ---
 
-## High-Energy Aviation Video Editor
+## Video Promosi Shorts yang Menjual
 
-Link: https://www.freelancer.com/projects/av-editing/High-Energy-Aviation-Video-Editor
+Link: https://www.freelancer.com/projects/social-media-marketing/Video-Promosi-Shorts-yang-Menjual
 
 Description: 
 
@@ -874,7 +874,7 @@ Description:
 
 Hello,
 
-I reviewed your project: High-Energy Aviation Video Editor
+I reviewed your project: Video Promosi Shorts yang Menjual
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -890,9 +890,9 @@ Best regards
 
 ---
 
-## Funny Shark Kisses Dinosaur Animation
+## Full-Stack AI/ML Developer Needed
 
-Link: https://www.freelancer.com/projects/2d-animation/Funny-Shark-Kisses-Dinosaur-Animation
+Link: https://www.freelancer.com/projects/machine-learning/Full-Stack-Developer-Needed-40877628
 
 Description: 
 
@@ -900,7 +900,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Funny Shark Kisses Dinosaur Animation
+I reviewed your project: Full-Stack AI/ML Developer Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,9 +916,9 @@ Best regards
 
 ---
 
-## Video Creator for B2B Short-Form Ads (Real Shoot + AI)
+## E-Token Automation Platform Development
 
-Link: https://www.freelancer.com/projects/video-services/Video-Creator-for-Short-Form
+Link: https://www.freelancer.com/projects/software-development/Token-Automation-Platform-Development
 
 Description: 
 
@@ -926,7 +926,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Video Creator for B2B Short-Form Ads (Real Shoot + AI)
+I reviewed your project: E-Token Automation Platform Development
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -942,9 +942,9 @@ Best regards
 
 ---
 
-## Create 3 Branded Animated Reels
+## Hyderabad Cloud Kitchen Content Shoot
 
-Link: https://www.freelancer.com/projects/2d-animation/Create-Branded-Animated-Reels
+Link: https://www.freelancer.com/projects/photography/Hyderabad-Cloud-Kitchen-Content-Shoot
 
 Description: 
 
@@ -952,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create 3 Branded Animated Reels
+I reviewed your project: Hyderabad Cloud Kitchen Content Shoot
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +968,9 @@ Best regards
 
 ---
 
-## Divit editing 1
+## Scandinavian Brand Design & 3D Content
 
-Link: https://www.freelancer.com/projects/video-post-editing/Divit-editing
+Link: https://www.freelancer.com/projects/3d-design/Scandinavian-Brand-Design-Content
 
 Description: 
 
@@ -978,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Divit editing 1
+I reviewed your project: Scandinavian Brand Design & 3D Content
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +994,9 @@ Best regards
 
 ---
 
-## Cinematic Birthday Video Creation
+## Host Live TikTok Remote Indonesia
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Cinematic-Birthday-Video-Creation-40875889
+Link: https://www.freelancer.com/projects/tiktok/Host-Live-TikTok-Remote-Indonesia
 
 Description: 
 
@@ -1004,7 +1004,85 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Birthday Video Creation
+I reviewed your project: Host Live TikTok Remote Indonesia
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Photo Editing Website and Marketing
+
+Link: https://www.freelancer.com/projects/web-development/Photo-Editing-Website-Marketing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Photo Editing Website and Marketing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Medical Reels Video Editor Needed
+
+Link: https://www.freelancer.com/projects/animation/Medical-Reels-Video-Editor-Needed
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Medical Reels Video Editor Needed
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Madhu Bank Simulation App
+
+Link: https://www.freelancer.com/projects/mongodb/Madhu-Bank-Simulation-App
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Madhu Bank Simulation App
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
