@@ -2,13 +2,13 @@
 
 Date: 2026-12-21
 
-Jobs found: 42
+Jobs found: 41
 
 ---
 
-## Remote Producer for Weekly Podcast
+## NSFW Video and Photo Enhancement
 
-Link: https://www.freelancer.com/projects/video-production/Remote-Producer-for-Weekly-Podcast
+Link: https://www.freelancer.com/projects/video-editing/NSFW-Video-Photo-Enhancement
 
 Description: 
 
@@ -16,7 +16,111 @@ Description:
 
 Hello,
 
-I reviewed your project: Remote Producer for Weekly Podcast
+I reviewed your project: NSFW Video and Photo Enhancement
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Word and Excel File Editing
+
+Link: https://www.freelancer.com/projects/data-management/Word-Excel-File-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Word and Excel File Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Native Spanish High-Ticket Sales Closer
+
+Link: https://www.freelancer.com/projects/sales/Native-Spanish-High-Ticket-Sales
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Native Spanish High-Ticket Sales Closer
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## YouTube Subscriber Growth Video
+
+Link: https://www.freelancer.com/projects/social-media-marketing/YouTube-Subscriber-Growth-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: YouTube Subscriber Growth Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Marketing Document Content Writing
+
+Link: https://www.freelancer.com/projects/article-writing/Marketing-Document-Content-Writing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Marketing Document Content Writing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,9 +526,9 @@ Best regards
 
 ---
 
-## Luxury Hair Campaign Video Editor
+## Hinglish YouTube Documentary Scriptwriter Needed
 
-Link: https://www.freelancer.com/projects/after-effects/Luxury-Hair-Campaign-Video-Editor
+Link: https://www.freelancer.com/projects/research/Hinglish-YouTube-Documentary
 
 Description: 
 
@@ -432,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Luxury Hair Campaign Video Editor
+I reviewed your project: Hinglish YouTube Documentary Scriptwriter Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -448,35 +552,9 @@ Best regards
 
 ---
 
-## Elegant Cinematic Birthday Video
+## Experienced YouTube Documentary Scriptwriter Needed – Research-Based, Storytelling & Engaging Scripts
 
-Link: https://www.freelancer.com/projects/sound-design/Elegant-Cinematic-Birthday-Video
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Elegant Cinematic Birthday Video
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## YouTube Video Editor Needed
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877638
+Link: https://www.freelancer.com/projects/script-writing/Experienced-YouTube-Documentary
 
 Description: 
 
@@ -484,33 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Video Editor Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## YouTube Video Editor Needed -- 2
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877639
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: YouTube Video Editor Needed -- 2
+I reviewed your project: Experienced YouTube Documentary Scriptwriter Needed – Research-Based, Storytelling & Engaging Scripts
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -563,6 +615,58 @@ Description:
 Hello,
 
 I reviewed your project: Part-Time Social Media Promotion Assistant
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## YouTube Video Editor Needed
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877638
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: YouTube Video Editor Needed
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## YouTube Video Editor Needed -- 2
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/YouTube-Video-Editor-Needed-40877639
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: YouTube Video Editor Needed -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -838,9 +942,9 @@ Best regards
 
 ---
 
-## Video Promosi Shorts yang Menjual -- 2
+## Luxury Hair Campaign Video Editor
 
-Link: https://www.freelancer.com/projects/video-services/Video-Promosi-Shorts-yang-Menjual
+Link: https://www.freelancer.com/projects/after-effects/Luxury-Hair-Campaign-Video-Editor
 
 Description: 
 
@@ -848,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Video Promosi Shorts yang Menjual -- 2
+I reviewed your project: Luxury Hair Campaign Video Editor
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,35 +968,9 @@ Best regards
 
 ---
 
-## Video Promosi Shorts yang Menjual
+## Elegant Cinematic Birthday Video
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Video-Promosi-Shorts-yang-Menjual
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Video Promosi Shorts yang Menjual
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Full-Stack AI/ML Developer Needed
-
-Link: https://www.freelancer.com/projects/machine-learning/Full-Stack-Developer-Needed-40877628
+Link: https://www.freelancer.com/projects/sound-design/Elegant-Cinematic-Birthday-Video
 
 Description: 
 
@@ -900,33 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Full-Stack AI/ML Developer Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## E-Token Automation Platform Development
-
-Link: https://www.freelancer.com/projects/software-development/Token-Automation-Platform-Development
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: E-Token Automation Platform Development
+I reviewed your project: Elegant Cinematic Birthday Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1005,84 +1057,6 @@ Description:
 Hello,
 
 I reviewed your project: Host Live TikTok Remote Indonesia
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Photo Editing Website and Marketing
-
-Link: https://www.freelancer.com/projects/web-development/Photo-Editing-Website-Marketing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Photo Editing Website and Marketing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Medical Reels Video Editor Needed
-
-Link: https://www.freelancer.com/projects/animation/Medical-Reels-Video-Editor-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Medical Reels Video Editor Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Madhu Bank Simulation App
-
-Link: https://www.freelancer.com/projects/mongodb/Madhu-Bank-Simulation-App
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Madhu Bank Simulation App
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
