@@ -2,7 +2,137 @@
 
 Date: 2026-12-23
 
-Jobs found: 45
+Jobs found: 47
+
+---
+
+## Remote support partner | Stable second income | Long-term collaboration
+
+Link: https://www.freelancer.com/projects/administrative-support/Remote-support-partner-Stable-second
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Remote support partner | Stable second income | Long-term collaboration
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Fast-Paced Gaming Video Edit
+
+Link: https://www.freelancer.com/projects/sound-design/Fast-Paced-Gaming-Video-Edit
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Fast-Paced Gaming Video Edit
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Cinematic Documentary Editing Sample
+
+Link: https://www.freelancer.com/projects/av-editing/Cinematic-Documentary-Editing-Sample
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic Documentary Editing Sample
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Dark Crime Documentary freeSample Edit
+
+Link: https://www.freelancer.com/projects/av-editing/Dark-Crime-Documentary-freeSample-Edit
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Dark Crime Documentary freeSample Edit
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Arabic Video Editor for Short Reels
+
+Link: https://www.freelancer.com/projects/video-post-editing/Arabic-Video-Editor-for-Short
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Arabic Video Editor for Short Reels
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -396,58 +526,6 @@ Best regards
 
 ---
 
-## Affordable Video Editor Needed
-
-Link: https://www.freelancer.com/projects/av-editing/Affordable-Video-Editor-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Affordable Video Editor Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI Vinyl Flooring Tutorial Videos
-
-Link: https://www.freelancer.com/projects/ai-video-editing/Vinyl-Flooring-Tutorial-Videos
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Vinyl Flooring Tutorial Videos
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Youth Sports Hype Video Production
 
 Link: https://www.freelancer.com/projects/ai-video-editing/Youth-Sports-Hype-Video-Production
@@ -485,32 +563,6 @@ Description:
 Hello,
 
 I reviewed your project: Create Trend-Driven Reels for digiRM
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Konten TikTok Menghasilkan Uang
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Konten-TikTok-Menghasilkan-Uang
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Konten TikTok Menghasilkan Uang
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,9 +916,9 @@ Best regards
 
 ---
 
-## Powerlifting Apparel Graphic Design
+## Affordable Video Editor Needed
 
-Link: https://www.freelancer.com/projects/product-design/Powerlifting-Apparel-Graphic-Design
+Link: https://www.freelancer.com/projects/av-editing/Affordable-Video-Editor-Needed
 
 Description: 
 
@@ -874,7 +926,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Powerlifting Apparel Graphic Design
+I reviewed your project: Affordable Video Editor Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1072,9 +1124,9 @@ Best regards
 
 ---
 
-## Academic Research Paper Editing
+## Scientific 3D Falling-Body Impact Simulation
 
-Link: https://www.freelancer.com/projects/academic-research/Academic-Research-Paper-Editing
+Link: https://www.freelancer.com/projects/mechanical-engineering/Scientific-Falling-Body-Impact
 
 Description: 
 
@@ -1082,7 +1134,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Academic Research Paper Editing
+I reviewed your project: Scientific 3D Falling-Body Impact Simulation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
