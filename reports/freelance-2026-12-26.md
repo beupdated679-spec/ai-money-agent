@@ -6,6 +6,58 @@ Jobs found: 42
 
 ---
 
+## Broker Needed to Sell AI Platform
+
+Link: https://www.freelancer.com/projects/sales/Broker-Needed-Sell-Platform
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Broker Needed to Sell AI Platform
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Fast-Paced Documentary Video Editing Sample 5min NoT paid Free
+
+Link: https://www.freelancer.com/projects/sound-design/Fast-Paced-Documentary-Video-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Fast-Paced Documentary Video Editing Sample 5min NoT paid Free
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Cinematic Pre-Wedding Film Editing
 
 Link: https://www.freelancer.com/projects/adobe-premiere-pro/Cinematic-Pre-Wedding-Film-Editing
@@ -474,32 +526,6 @@ Best regards
 
 ---
 
-## Cinematic Wedding Photo Editing
-
-Link: https://www.freelancer.com/projects/color-grading/Cinematic-Wedding-Photo-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Cinematic Wedding Photo Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Engaging Reels and Shorts Editing
 
 Link: https://www.freelancer.com/projects/video-production/Engaging-Reels-Shorts-Editing
@@ -511,32 +537,6 @@ Description:
 Hello,
 
 I reviewed your project: Engaging Reels and Shorts Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Social Media Growth and Lead Generation
-
-Link: https://www.freelancer.com/projects/social-media-management/Social-Media-Growth-Lead-Generation
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Social Media Growth and Lead Generation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,6 +864,32 @@ Best regards
 
 ---
 
+## Performance Marketing Specialist Needed
+
+Link: https://www.freelancer.com/projects/digital-marketing/Performance-Marketing-Specialist-Needed-40883671
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Performance Marketing Specialist Needed
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Vector Licencie Keyman
 
 Link: https://www.freelancer.com/projects/automation/Vector-Licencie-Keyman
@@ -942,6 +968,32 @@ Best regards
 
 ---
 
+## Cinematic Wedding Photo Editing
+
+Link: https://www.freelancer.com/projects/color-grading/Cinematic-Wedding-Photo-Editing
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Cinematic Wedding Photo Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Ongoing Japanese-English Translation Support
 
 Link: https://www.freelancer.com/projects/language-tutoring/Ongoing-Japanese-English-Translation
@@ -979,58 +1031,6 @@ Description:
 Hello,
 
 I reviewed your project: Korean-English Translation and Proofreading
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Japanese to English or Vice versa Translation and Proofreading
-
-Link: https://www.freelancer.com/projects/english-translation/Japanese-English-Vice-versa-Translation
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Japanese to English or Vice versa Translation and Proofreading
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Professional Resume Redesign -- 2
-
-Link: https://www.freelancer.com/projects/microsoft-word/Professional-Resume-Redesign-40883922
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Professional Resume Redesign -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
