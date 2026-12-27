@@ -2,7 +2,85 @@
 
 Date: 2026-12-27
 
-Jobs found: 49
+Jobs found: 46
+
+---
+
+## Elegant Wedding Invitation Video
+
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Elegant-Wedding-Invitation-Video-40885476
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Elegant Wedding Invitation Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## YouTube Video Storytelling Editor -- 2
+
+Link: https://www.freelancer.com/projects/graphic-design/YouTube-Video-Storytelling-Editor-40885469
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: YouTube Video Storytelling Editor -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## YouTube Video Storytelling Editor
+
+Link: https://www.freelancer.com/projects/graphic-design/YouTube-Video-Storytelling-Editor
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: YouTube Video Storytelling Editor
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -433,84 +511,6 @@ Description:
 Hello,
 
 I reviewed your project: Video Promosi Media Sosial
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI Product Videos for Reels
-
-Link: https://www.freelancer.com/projects/ai-video/Product-Videos-for-Reels
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Product Videos for Reels
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Fast-Paced Finance Video Editing
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Fast-Paced-Finance-Video-Editing
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Fast-Paced Finance Video Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Athlete Creator Partners Wanted
-
-Link: https://www.freelancer.com/projects/content-creation/Athlete-Creator-Partners-Wanted
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Athlete Creator Partners Wanted
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +968,9 @@ Best regards
 
 ---
 
-## Create AI Retro Dance Video
+## AI Product Videos for Reels
 
-Link: https://www.freelancer.com/projects/ai-animation/Transform-Photo-into-Dance-Video
+Link: https://www.freelancer.com/projects/ai-video/Product-Videos-for-Reels
 
 Description: 
 
@@ -978,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create AI Retro Dance Video
+I reviewed your project: AI Product Videos for Reels
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +994,9 @@ Best regards
 
 ---
 
-## Cinematic Lifestyle & Travel Video Editing
+## Fast-Paced Finance Video Editing
 
-Link: https://www.freelancer.com/projects/sound-design/Cinematic-Lifestyle-Travel-Video-Editing
+Link: https://www.freelancer.com/projects/social-media-marketing/Fast-Paced-Finance-Video-Editing
 
 Description: 
 
@@ -1004,7 +1004,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Lifestyle & Travel Video Editing
+I reviewed your project: Fast-Paced Finance Video Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,35 +1020,9 @@ Best regards
 
 ---
 
-## AI Video with Realistic Human Performance
+## Athlete Creator Partners Wanted
 
-Link: https://www.freelancer.com/projects/ai-video/Video-with-Realistic-Human-Performance
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Video with Realistic Human Performance
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Konten TikTok yang Menarik
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Konten-TikTok-yang-Menarik-40885127
+Link: https://www.freelancer.com/projects/content-creation/Athlete-Creator-Partners-Wanted
 
 Description: 
 
@@ -1056,7 +1030,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Konten TikTok yang Menarik
+I reviewed your project: Athlete Creator Partners Wanted
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1176,35 +1150,9 @@ Best regards
 
 ---
 
-## Handwritten PDF Transcription to Word
+## Educational Children’s Story Writer
 
-Link: https://www.freelancer.com/projects/microsoft-word/Handwritten-PDF-Transcription-Word
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Handwritten PDF Transcription to Word
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Instagram Reels for Local Services
-
-Link: https://www.freelancer.com/projects/video-editing/Instagram-Reels-for-Local-Services
+Link: https://www.freelancer.com/projects/book-writing/Educational-Children-Story-Writer
 
 Description: 
 
@@ -1212,33 +1160,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Instagram Reels for Local Services
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## WordPress Health Blog Content
-
-Link: https://www.freelancer.com/projects/wordpress/WordPress-Health-Blog-Content
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: WordPress Health Blog Content
+I reviewed your project: Educational Children’s Story Writer
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
