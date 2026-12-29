@@ -1,14 +1,14 @@
 # Freelance Opportunities
 
-Date: 2026-12-28
+Date: 2026-12-29
 
-Jobs found: 49
+Jobs found: 44
 
 ---
 
-## Fast-Paced Short Video Editing
+## Transparent Background Portrait Editing
 
-Link: https://www.freelancer.com/projects/video-post-editing/Fast-Paced-Short-Video-Editing
+Link: https://www.freelancer.com/projects/background-removal/Transparent-Background-Portrait-Editing
 
 Description: 
 
@@ -16,7 +16,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Fast-Paced Short Video Editing
+I reviewed your project: Transparent Background Portrait Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -32,9 +32,9 @@ Best regards
 
 ---
 
-## Edit 30 Engaging Short Videos
+## Portrait Retouching and Background Editing
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Edit-Engaging-Short-Videos
+Link: https://www.freelancer.com/projects/image-processing/Portrait-Retouching-Background-Editing
 
 Description: 
 
@@ -42,7 +42,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit 30 Engaging Short Videos
+I reviewed your project: Portrait Retouching and Background Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -58,9 +58,9 @@ Best regards
 
 ---
 
-## video editing graphic designer make a youtube thumbnail 
+## Create a Roblox Animation
 
-Link: https://www.freelancer.com/projects/advertisement-design/Maybelline-Luxury-Lipstick-Story
+Link: https://www.freelancer.com/projects/roblox/Create-Roblox-Animation
 
 Description: 
 
@@ -68,7 +68,7 @@ Description:
 
 Hello,
 
-I reviewed your project: video editing graphic designer make a youtube thumbnail 
+I reviewed your project: Create a Roblox Animation
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -84,9 +84,9 @@ Best regards
 
 ---
 
-## Documents Verification Tasks based in Algeria (Setif, Constantine, Batna)
+## Count Cars Across Multiple Videos
 
-Link: https://www.freelancer.com/projects/field-research/Documents-Verification-Tasks-based
+Link: https://www.freelancer.com/projects/computer-vision/Count-Cars-Across-Multiple-Videos
 
 Description: 
 
@@ -94,7 +94,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Documents Verification Tasks based in Algeria (Setif, Constantine, Batna)
+I reviewed your project: Count Cars Across Multiple Videos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -110,9 +110,9 @@ Best regards
 
 ---
 
-## Create AcquiGauge Sales Videos
+## Clean Talking-Head Video Editing
 
-Link: https://www.freelancer.com/projects/script-writing/Create-AcquiGauge-Sales-Videos
+Link: https://www.freelancer.com/projects/av-editing/Clean-Talking-Head-Video-Editing
 
 Description: 
 
@@ -120,7 +120,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create AcquiGauge Sales Videos
+I reviewed your project: Clean Talking-Head Video Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -136,9 +136,9 @@ Best regards
 
 ---
 
-## 30-Day Video Editing Package
+## Fast-Paced YouTube Shorts Editing
 
-Link: https://www.freelancer.com/projects/animation/Day-Video-Editing-Package
+Link: https://www.freelancer.com/projects/youtube/Fast-Paced-YouTube-Shorts-Editing-40888435
 
 Description: 
 
@@ -146,7 +146,7 @@ Description:
 
 Hello,
 
-I reviewed your project: 30-Day Video Editing Package
+I reviewed your project: Fast-Paced YouTube Shorts Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -162,9 +162,9 @@ Best regards
 
 ---
 
-## Fast-Paced Crime Story Video Sample 5min Not paid.
+## Edit YA Romance Novel
 
-Link: https://www.freelancer.com/projects/sound-design/Fast-Paced-Crime-Story-Video
+Link: https://www.freelancer.com/projects/copy-editing/Edit-Romance-Novel
 
 Description: 
 
@@ -172,7 +172,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Fast-Paced Crime Story Video Sample 5min Not paid.
+I reviewed your project: Edit YA Romance Novel
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -188,9 +188,9 @@ Best regards
 
 ---
 
-## Cinematic Travel Vlog Editor
+## Edit YouTube Videos
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Cinematic-Travel-Vlog-Editor-40887022
+Link: https://www.freelancer.com/projects/youtube-video-editing/Edit-YouTube-Videos-40888411
 
 Description: 
 
@@ -198,7 +198,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Travel Vlog Editor
+I reviewed your project: Edit YouTube Videos
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -214,9 +214,9 @@ Best regards
 
 ---
 
-## Cinematic Travel Vlog Editor -- 2
+## Create Engaging Social Media Content
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Cinematic-Travel-Vlog-Editor-40887023
+Link: https://www.freelancer.com/projects/video-editing/Create-Engaging-Social-Media-Content
 
 Description: 
 
@@ -224,7 +224,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Cinematic Travel Vlog Editor -- 2
+I reviewed your project: Create Engaging Social Media Content
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -240,9 +240,9 @@ Best regards
 
 ---
 
-## Edit Cinematic Crime Story 5Min Unpaid Sample
+## Podcast Video Audio Editor
 
-Link: https://www.freelancer.com/projects/av-editing/Edit-Cinematic-Crime-Story-Min
+Link: https://www.freelancer.com/projects/audio-editing/Podcast-Video-Audio-Editor
 
 Description: 
 
@@ -250,7 +250,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Cinematic Crime Story 5Min Unpaid Sample
+I reviewed your project: Podcast Video Audio Editor
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -266,9 +266,9 @@ Best regards
 
 ---
 
-## UGC Creator for SaaS Videos
+## Corporate Video Storytelling in Kuala Lumpur
 
-Link: https://www.freelancer.com/projects/video-editing/UGC-Creator-for-SaaS-Videos
+Link: https://www.freelancer.com/projects/content-creation/Corporate-Video-Storytelling-Kuala
 
 Description: 
 
@@ -276,7 +276,7 @@ Description:
 
 Hello,
 
-I reviewed your project: UGC Creator for SaaS Videos
+I reviewed your project: Corporate Video Storytelling in Kuala Lumpur
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -292,9 +292,9 @@ Best regards
 
 ---
 
-## High End 3D CGI Jewelry Animation for Luxury Diamond Brand
+## Commission-Only Appointment Setter / Sales Rep – Web Design & Software (Remote)
 
-Link: https://www.freelancer.com/projects/3d-graphic-design/High-End-CGI-Jewelry-Animation
+Link: https://www.freelancer.com/projects/appointment-setting/Commission-Only-Appointment-Setter-Sales-40888387
 
 Description: 
 
@@ -302,7 +302,7 @@ Description:
 
 Hello,
 
-I reviewed your project: High End 3D CGI Jewelry Animation for Luxury Diamond Brand
+I reviewed your project: Commission-Only Appointment Setter / Sales Rep – Web Design & Software (Remote)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -318,9 +318,9 @@ Best regards
 
 ---
 
-## Story-Driven YouTube Shorts Editing
+## Warm Hindi Voice-Over for Video
 
-Link: https://www.freelancer.com/projects/content-strategy/Story-Driven-YouTube-Shorts-Editing
+Link: https://www.freelancer.com/projects/voice-over/Warm-Hindi-Voice-Over-for
 
 Description: 
 
@@ -328,7 +328,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Story-Driven YouTube Shorts Editing
+I reviewed your project: Warm Hindi Voice-Over for Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -344,9 +344,9 @@ Best regards
 
 ---
 
-## Medical Education Content Management
+## Wedding Video Editing Specialist
 
-Link: https://www.freelancer.com/projects/content-creation/Medical-Education-Content-Management
+Link: https://www.freelancer.com/projects/cinematography/Wedding-Video-Editing-Specialist
 
 Description: 
 
@@ -354,7 +354,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Medical Education Content Management
+I reviewed your project: Wedding Video Editing Specialist
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -370,9 +370,9 @@ Best regards
 
 ---
 
-## Confirmis Site Verifier in The Hague, The Netherlands. -- 2
+## Fast-Paced YouTube Shorts Editing
 
-Link: https://www.freelancer.com/projects/photography/Confirmis-Site-Verifier-The-Hague-40886851
+Link: https://www.freelancer.com/projects/youtube/Fast-Paced-YouTube-Shorts-Editing-40888351
 
 Description: 
 
@@ -380,7 +380,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Confirmis Site Verifier in The Hague, The Netherlands. -- 2
+I reviewed your project: Fast-Paced YouTube Shorts Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -396,9 +396,9 @@ Best regards
 
 ---
 
-## Edit Full Gameplay YouTube Videos
+## Build Social Growth and Awareness
 
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Edit-Full-Gameplay-YouTube-Videos
+Link: https://www.freelancer.com/projects/content-creation/Build-Social-Growth-Awareness
 
 Description: 
 
@@ -406,7 +406,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Edit Full Gameplay YouTube Videos
+I reviewed your project: Build Social Growth and Awareness
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -422,9 +422,9 @@ Best regards
 
 ---
 
-## Grow B2B Leather Sales in united states
+## Educational YouTube Script Writing
 
-Link: https://www.freelancer.com/projects/digital-marketing/Grow-Leather-Sales-united-states
+Link: https://www.freelancer.com/projects/script-writing/Educational-YouTube-Script-Writing
 
 Description: 
 
@@ -432,7 +432,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Grow B2B Leather Sales in united states
+I reviewed your project: Educational YouTube Script Writing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -448,9 +448,9 @@ Best regards
 
 ---
 
-## Freelance B2B Tech Content Writer
+## Funny Movie Reaction Video Edit
 
-Link: https://www.freelancer.com/projects/seo-writing/Freelance-Tech-Content-Writer
+Link: https://www.freelancer.com/projects/video-post-editing/Funny-Movie-Reaction-Video-Edit
 
 Description: 
 
@@ -458,7 +458,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Freelance B2B Tech Content Writer
+I reviewed your project: Funny Movie Reaction Video Edit
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -474,9 +474,9 @@ Best regards
 
 ---
 
-## Original Cinematic AI Movies
+## Record Course Video
 
-Link: https://www.freelancer.com/projects/ai-video-editing/Original-Cinematic-Movies
+Link: https://www.freelancer.com/projects/public-speaking/Record-Course-Video
 
 Description: 
 
@@ -484,7 +484,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Original Cinematic AI Movies
+I reviewed your project: Record Course Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -500,9 +500,9 @@ Best regards
 
 ---
 
-## Telugu 2D Animation Series Producer Partner
+## Site Verification in GYEONGGI-DO, KOREA
 
-Link: https://www.freelancer.com/projects/2d-animation/Telugu-Animation-Series-Producer-Partner
+Link: https://www.freelancer.com/projects/photography/Site-Verification-GYEONGGI-KOREA
 
 Description: 
 
@@ -510,7 +510,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Telugu 2D Animation Series Producer Partner
+I reviewed your project: Site Verification in GYEONGGI-DO, KOREA
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -526,9 +526,9 @@ Best regards
 
 ---
 
-## Skilled VA for Social Media
+## Educational YouTube Content for Professionals
 
-Link: https://www.freelancer.com/projects/data-entry/Skilled-for-Social-Media
+Link: https://www.freelancer.com/projects/video-production/Educational-YouTube-Content-for
 
 Description: 
 
@@ -536,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Skilled VA for Social Media
+I reviewed your project: Educational YouTube Content for Professionals
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -552,9 +552,9 @@ Best regards
 
 ---
 
-## Creative Social Media Designer Needed
+## Clean YouTube Shorts Editor - 29/12/2026 07:37 EST
 
-Link: https://www.freelancer.com/projects/social-media-marketing/Creative-Social-Media-Designer-Needed
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Clean-YouTube-Shorts-Editor-EST-40888431
 
 Description: 
 
@@ -562,7 +562,59 @@ Description:
 
 Hello,
 
-I reviewed your project: Creative Social Media Designer Needed
+I reviewed your project: Clean YouTube Shorts Editor - 29/12/2026 07:37 EST
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Compose and Produce Authentic Traditional Indian Instrumental Music
+
+Link: https://www.freelancer.com/projects/music-production/Compose-Produce-Authentic-Traditional
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Compose and Produce Authentic Traditional Indian Instrumental Music
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Research Targeted Instagram Influencer Leads
+
+Link: https://www.freelancer.com/projects/lead-generation/Research-Targeted-Instagram-Influencer
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Research Targeted Instagram Influencer Leads
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -604,9 +656,9 @@ Best regards
 
 ---
 
-## Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa
+## Virtual Assistant for Social Growth
 
-Link: https://www.freelancer.com/projects/web-scraping/Web-Scraping-Lead-Generation-Specialist
+Link: https://www.freelancer.com/projects/social-media-management/Virtual-Assistant-for-Social-Growth
 
 Description: 
 
@@ -614,7 +666,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Web Scraping & Lead Generation Specialist – Pentecostal and Apostolic Churches in Africa
+I reviewed your project: Virtual Assistant for Social Growth
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -630,9 +682,9 @@ Best regards
 
 ---
 
-## YouTube Scriptwriter for Grow on youtube
+## Project based Travel Vlog Video Editor
 
-Link: https://www.freelancer.com/projects/script-writing/YouTube-Scriptwriter-for-Grow-youtube
+Link: https://www.freelancer.com/projects/adobe-premiere-pro/Project-based-Travel-Vlog-Video
 
 Description: 
 
@@ -640,7 +692,7 @@ Description:
 
 Hello,
 
-I reviewed your project: YouTube Scriptwriter for Grow on youtube
+I reviewed your project: Project based Travel Vlog Video Editor
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -656,9 +708,9 @@ Best regards
 
 ---
 
-## Create Faceless Casino YouTube Videos
+## Podcast Editing Specialist Needed
 
-Link: https://www.freelancer.com/projects/ai-video-editing/Create-Faceless-Casino-YouTube-Videos
+Link: https://www.freelancer.com/projects/audio-editing/Podcast-Editing-Specialist-Needed-40888115
 
 Description: 
 
@@ -666,7 +718,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create Faceless Casino YouTube Videos
+I reviewed your project: Podcast Editing Specialist Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -682,9 +734,9 @@ Best regards
 
 ---
 
-## Gaming Video and Thumbnail Editing
+## Track Meet Promotion and Registration
 
-Link: https://www.freelancer.com/projects/youtube/Gaming-Video-Thumbnail-Editing
+Link: https://www.freelancer.com/projects/event-management/Track-Meet-Promotion-Registration
 
 Description: 
 
@@ -692,7 +744,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Gaming Video and Thumbnail Editing
+I reviewed your project: Track Meet Promotion and Registration
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -708,9 +760,9 @@ Best regards
 
 ---
 
-## Long-Term Telugu 2D Animation Series
+## Cinematic YouTube Editor for Travel Content
 
-Link: https://www.freelancer.com/projects/2d-animation/Long-Term-Telugu-Animation-Series
+Link: https://www.freelancer.com/projects/color-grading/Cinematic-YouTube-Editor-for-Travel
 
 Description: 
 
@@ -718,7 +770,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Long-Term Telugu 2D Animation Series
+I reviewed your project: Cinematic YouTube Editor for Travel Content
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -734,9 +786,9 @@ Best regards
 
 ---
 
-## 日本市场媒体代表招募
+## YouTube Scripts for Beginners
 
-Link: https://www.freelancer.com/projects/social-media-management/project-40886677
+Link: https://www.freelancer.com/projects/script-writing/YouTube-Scripts-for-Beginners
 
 Description: 
 
@@ -744,7 +796,7 @@ Description:
 
 Hello,
 
-I reviewed your project: 日本市场媒体代表招募
+I reviewed your project: YouTube Scripts for Beginners
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -760,9 +812,9 @@ Best regards
 
 ---
 
-## 3D Custom Tailoring Shop -- 2
+## Clean Reels and Shorts Editing
 
-Link: https://www.freelancer.com/projects/rendering/Custom-Tailoring-Shop
+Link: https://www.freelancer.com/projects/video-post-editing/Clean-Reels-Shorts-Editing-40887939
 
 Description: 
 
@@ -770,7 +822,7 @@ Description:
 
 Hello,
 
-I reviewed your project: 3D Custom Tailoring Shop -- 2
+I reviewed your project: Clean Reels and Shorts Editing
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -786,9 +838,9 @@ Best regards
 
 ---
 
-## Realistic AI Reels for Help App
+## Professional Business YouTube Thumbnails
 
-Link: https://www.freelancer.com/projects/ai-video/Realistic-Reels-for-Help-App
+Link: https://www.freelancer.com/projects/branding/Professional-Business-YouTube-Thumbnails
 
 Description: 
 
@@ -796,7 +848,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Realistic AI Reels for Help App
+I reviewed your project: Professional Business YouTube Thumbnails
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -812,9 +864,9 @@ Best regards
 
 ---
 
-## Create 3 Video Reels for Facebook -- 2
+## Test Readers Wanted
 
-Link: https://www.freelancer.com/projects/ai-video-editing/Create-Video-Reels-for-Facebook-40886781
+Link: https://www.freelancer.com/projects/book-review/Test-Readers-Wanted
 
 Description: 
 
@@ -822,7 +874,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Create 3 Video Reels for Facebook -- 2
+I reviewed your project: Test Readers Wanted
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -838,9 +890,9 @@ Best regards
 
 ---
 
-## Vibrant Banaras Trip Photo Editing
+## M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)
 
-Link: https://www.freelancer.com/projects/photo-retouching/Vibrant-Banaras-Trip-Photo-Editing
+Link: https://www.freelancer.com/projects/lead-generation/Sales-Role-Start-Setter-Grow
 
 Description: 
 
@@ -848,7 +900,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Vibrant Banaras Trip Photo Editing
+I reviewed your project: M&A Sales Role: Start as Setter, Grow into Closer (Base + Commission)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -864,9 +916,9 @@ Best regards
 
 ---
 
-## Energetic Wedding Reels
+## Social Media Motion Graphics Repository
 
-Link: https://www.freelancer.com/projects/content-creation/Energetic-Wedding-Reels
+Link: https://www.freelancer.com/projects/motion-graphics/Social-Media-Motion-Graphics-Repository
 
 Description: 
 
@@ -874,7 +926,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Energetic Wedding Reels
+I reviewed your project: Social Media Motion Graphics Repository
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -890,9 +942,9 @@ Best regards
 
 ---
 
-## Energetic Wedding Reels -- 2
+## Content Editing and Transcription Support
 
-Link: https://www.freelancer.com/projects/content-creation/Energetic-Wedding-Reels-40886716
+Link: https://www.freelancer.com/projects/copy-editing/Content-Editing-Transcription-Support
 
 Description: 
 
@@ -900,7 +952,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Energetic Wedding Reels -- 2
+I reviewed your project: Content Editing and Transcription Support
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -916,9 +968,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Aragonese (AI Training Project)_3
+## Create AI Social Media Video
 
-Link: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Aragonese-Training
+Link: https://www.freelancer.com/projects/after-effects/Create-Social-Media-Video-40888059
 
 Description: 
 
@@ -926,7 +978,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Aragonese (AI Training Project)_3
+I reviewed your project: Create AI Social Media Video
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -942,9 +994,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Occitan (AI Training Project)_3
+## MCP Freelancer Project Management Integration
 
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Occitan-Training
+Link: https://www.freelancer.com/projects/ai-chatbot/MCP-Freelancer-Project-Management
 
 Description: 
 
@@ -952,7 +1004,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Occitan (AI Training Project)_3
+I reviewed your project: MCP Freelancer Project Management Integration
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -968,9 +1020,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Sardinian (AI Training Project)_3
+## Real Hindi & English Business Reels
 
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Sardinian-Training
+Link: https://www.freelancer.com/projects/video-production/Real-Hindi-English-Business-Reels
 
 Description: 
 
@@ -978,7 +1030,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Sardinian (AI Training Project)_3
+I reviewed your project: Real Hindi & English Business Reels
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +1046,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Corsican (AI Training Project)_3
+## Wedding Photo Polish
 
-Link: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Corsican-Training
+Link: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Polish
 
 Description: 
 
@@ -1004,7 +1056,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Corsican (AI Training Project)_3
+I reviewed your project: Wedding Photo Polish
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,9 +1072,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Breton (AI Training Project)_3
+## Wedding Photo Polish -- 2
 
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Breton-Training
+Link: https://www.freelancer.com/projects/photo-retouching/Wedding-Photo-Polish-40888137
 
 Description: 
 
@@ -1030,7 +1082,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Breton (AI Training Project)_3
+I reviewed your project: Wedding Photo Polish -- 2
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1046,9 +1098,9 @@ Best regards
 
 ---
 
-## Source Māori School Learning Materials
+## PowerPoint Training Template Design
 
-Link: https://www.freelancer.com/projects/ai-content-creation/Source-ori-School-Learning-Materials
+Link: https://www.freelancer.com/projects/graphic-design/PowerPoint-Training-Template-Design
 
 Description: 
 
@@ -1056,7 +1108,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Source Māori School Learning Materials
+I reviewed your project: PowerPoint Training Template Design
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1072,35 +1124,9 @@ Best regards
 
 ---
 
-## Document Sourcing- Scots Gaelic (AI Training Project)_3
+## Educational Certificate verification - Malaysia
 
-Link: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Scots-Gaelic-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Scots Gaelic (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Papiamento (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Papiamento-Training
+Link: https://www.freelancer.com/projects/data-entry/Educational-Certificate-verification-40880560
 
 Description: 
 
@@ -1108,163 +1134,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Document Sourcing- Papiamento (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Romansh (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/data-entry/Document-Sourcing-Romansh-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Romansh (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Shan (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/research/Document-Sourcing-Shan-Training-Project
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Shan (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Lingala (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Lingala-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Lingala (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Tatar (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Tatar-Training-Project
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Tatar (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Guarani (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Guarani-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Guarani (AI Training Project)_3
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Document Sourcing- Siswati/Swazi (AI Training Project)_3
-
-Link: https://www.freelancer.com/projects/sourcing/Document-Sourcing-Siswati-Swazi-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Document Sourcing- Siswati/Swazi (AI Training Project)_3
+I reviewed your project: Educational Certificate verification - Malaysia
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
