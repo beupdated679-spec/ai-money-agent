@@ -6,6 +6,84 @@ Jobs found: 49
 
 ---
 
+## 60-Second Neon New Year Countdown
+
+Link: https://www.freelancer.com/projects/video-production/Second-Neon-New-Year-Countdown
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: 60-Second Neon New Year Countdown
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Voice Lip Sync for Video
+
+Link: https://www.freelancer.com/projects/lip-sync-animation/Voice-Lip-Sync-for-Video
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Voice Lip Sync for Video
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Labeled Parody Video Creation
+
+Link: https://www.freelancer.com/projects/ai-video/Labeled-Parody-Video-Creation
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Labeled Parody Video Creation
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Create Trend-Driven Business Reels
 
 Link: https://www.freelancer.com/projects/video-editing/Create-Trend-Driven-Business-Reels
@@ -433,84 +511,6 @@ Description:
 Hello,
 
 I reviewed your project: AI-Generated Company Profile Video
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI Character Instagram Reels
-
-Link: https://www.freelancer.com/projects/social-media-marketing/Character-Instagram-Reels
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI Character Instagram Reels
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Live Fitness Class App Development
-
-Link: https://www.freelancer.com/projects/android/Live-Fitness-Class-App-Development
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Live Fitness Class App Development
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Freelance Proposal Writing Support
-
-Link: https://www.freelancer.com/projects/proposal-bid-writing/Freelance-Proposal-Writing-Support
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Freelance Proposal Writing Support
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1020,6 +1020,32 @@ Best regards
 
 ---
 
+## AI Character Instagram Reels
+
+Link: https://www.freelancer.com/projects/social-media-marketing/Character-Instagram-Reels
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: AI Character Instagram Reels
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
 ## Essay Humanization and Proofreading
 
 Link: https://www.freelancer.com/projects/academic-writing/Essay-Humanization-Proofreading
@@ -1213,32 +1239,6 @@ Description:
 Hello,
 
 I reviewed your project: Event Center Website and Marketing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## RX 100 Reels Scriptwriting
-
-Link: https://www.freelancer.com/projects/after-effects/Reels-Scriptwriting
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: RX 100 Reels Scriptwriting
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
