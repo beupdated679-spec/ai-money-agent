@@ -2,7 +2,189 @@
 
 Date: 2027-01-01
 
-Jobs found: 48
+Jobs found: 51
+
+---
+
+## Walking Videos Needed in Durban, South Africa: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Durban-South
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Durban, South Africa: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Refine Futuristic Sci-Fi Weapon Models
+
+Link: https://www.freelancer.com/projects/3d-design/Refine-Futuristic-Sci-Weapon-Models
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Refine Futuristic Sci-Fi Weapon Models
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Yogyakarta, Indonesia: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Yogyakarta
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Yogyakarta, Indonesia: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Mombasa, Kenya: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Mombasa-Kenya
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Mombasa, Kenya: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Abuja, Nigeria: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Abuja-Nigeria
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Abuja, Nigeria: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Content Writing and Editing
+
+Link: https://www.freelancer.com/projects/content-development/Content-Writing-Editing-40892310
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Content Writing and Editing
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Cape Town, South Africa: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Cape-Town
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Cape Town, South Africa: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -344,9 +526,9 @@ Best regards
 
 ---
 
-## Dermatologist or Medical Esthetician to Film 10-15 Min Clinical Treatment Demos (No Face Required)
+## Grow Instagram and YouTube Audiences
 
-Link: https://www.freelancer.com/projects/video-production/Dermatologist-Medical-Esthetician-Film
+Link: https://www.freelancer.com/projects/content-marketing/Grow-Instagram-YouTube-Audiences
 
 Description: 
 
@@ -354,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Dermatologist or Medical Esthetician to Film 10-15 Min Clinical Treatment Demos (No Face Required)
+I reviewed your project: Grow Instagram and YouTube Audiences
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -370,9 +552,9 @@ Best regards
 
 ---
 
-## Canadian Immigration Digital Marketing Partner --
+## Own Google Ads, Achieve 2+ ROAS
 
-Link: https://www.freelancer.com/projects/digital-marketing/Canadian-Immigration-Digital-Marketing-40892202
+Link: https://www.freelancer.com/projects/google-ads/Own-Google-Ads-Achieve-ROAS
 
 Description: 
 
@@ -380,7 +562,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Canadian Immigration Digital Marketing Partner --
+I reviewed your project: Own Google Ads, Achieve 2+ ROAS
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -485,84 +667,6 @@ Description:
 Hello,
 
 I reviewed your project: Inspire Youth Through Purposeful Web Design
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## AI SaaS Sales & Customer Success - HeyConnects.com
-
-Link: https://www.freelancer.com/projects/saas/SaaS-Sales-Customer-Success-HeyConnects
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: AI SaaS Sales & Customer Success - HeyConnects.com
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Grow Instagram and YouTube Audiences
-
-Link: https://www.freelancer.com/projects/content-marketing/Grow-Instagram-YouTube-Audiences
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Grow Instagram and YouTube Audiences
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Own Google Ads, Achieve 2+ ROAS
-
-Link: https://www.freelancer.com/projects/google-ads/Own-Google-Ads-Achieve-ROAS
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Own Google Ads, Achieve 2+ ROAS
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -693,32 +797,6 @@ Description:
 Hello,
 
 I reviewed your project: Social Media Video Editor
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Hand-Drawn Vertical Animation Needed
-
-Link: https://www.freelancer.com/projects/2d-animation/Hand-Drawn-Vertical-Animation-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Hand-Drawn Vertical Animation Needed
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -942,9 +1020,9 @@ Best regards
 
 ---
 
-## Create an Engaging Social Media Post
+## AI Cartoon Shorts for Social Media
 
-Link: https://www.freelancer.com/projects/graphic-design/Create-Engaging-Social-Media-Post
+Link: https://www.freelancer.com/projects/ai-animation/Cartoon-Shorts-for-Social-Media
 
 Description: 
 
@@ -952,7 +1030,59 @@ Description:
 
 Hello,
 
-I reviewed your project: Create an Engaging Social Media Post
+I reviewed your project: AI Cartoon Shorts for Social Media
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Canadian Immigration Digital Marketing Partner --
+
+Link: https://www.freelancer.com/projects/digital-marketing/Canadian-Immigration-Digital-Marketing-40892202
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Canadian Immigration Digital Marketing Partner --
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Dermatologist or Medical Esthetician to Film 10-15 Min Clinical Treatment Demos (No Face Required)
+
+Link: https://www.freelancer.com/projects/video-production/Dermatologist-Medical-Esthetician-Film
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Dermatologist or Medical Esthetician to Film 10-15 Min Clinical Treatment Demos (No Face Required)
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1187,58 +1317,6 @@ Description:
 Hello,
 
 I reviewed your project: Deceased Grandfather Lip Sync
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Kids Family Reel Editor Needed
-
-Link: https://www.freelancer.com/projects/video-post-editing/Kids-Family-Reel-Editor-Needed
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Kids Family Reel Editor Needed
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## English Learning Platform
-
-Link: https://www.freelancer.com/projects/website-design/English-Learning-Platform
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: English Learning Platform
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
