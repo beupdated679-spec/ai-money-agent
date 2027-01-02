@@ -2,7 +2,163 @@
 
 Date: 2027-01-02
 
-Jobs found: 50
+Jobs found: 51
+
+---
+
+## Walking Videos Needed in Johannesburg, South Africa: iPhone 11+ or Samsung S21+ -- 3
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Johannesburg-South-40893493
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Johannesburg, South Africa: iPhone 11+ or Samsung S21+ -- 3
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Abuja, Nigeria: iPhone 11+ or Samsung S21+ -- 3
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Abuja-Nigeria-40893479
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Abuja, Nigeria: iPhone 11+ or Samsung S21+ -- 3
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Grow Instagram Reels Organically
+
+Link: https://www.freelancer.com/projects/instagram-marketing/Grow-Instagram-Reels-Organically
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Grow Instagram Reels Organically
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Pretoria, South Africa: iPhone 11+ or Samsung S21+
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Pretoria-South
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Pretoria, South Africa: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Surabaya, Indonesia: iPhone 11+ or Samsung S21+ -- 2
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Surabaya-Indonesia-40892820
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Surabaya, Indonesia: iPhone 11+ or Samsung S21+ -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Walking Videos Needed in Bekasi, Indonesia: iPhone 11+ or Samsung S21+ -- 2
+
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Bekasi-Indonesia-40893461
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Walking Videos Needed in Bekasi, Indonesia: iPhone 11+ or Samsung S21+ -- 2
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
 
 ---
 
@@ -121,32 +277,6 @@ Description:
 Hello,
 
 I reviewed your project: Walking Videos Needed in Kaunas, Lithuania: iPhone 11+ or Samsung S21+
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Walking Videos Needed in Abeokuta, Nigeria: iPhone 11+ or Samsung S21+
-
-Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Abeokuta-Nigeria
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Walking Videos Needed in Abeokuta, Nigeria: iPhone 11+ or Samsung S21+
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -370,32 +500,6 @@ Best regards
 
 ---
 
-## Personal Video Editing
-
-Link: https://www.freelancer.com/projects/adobe-premiere-pro/Personal-Video-Editing-40893388
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Personal Video Editing
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
 ## Walking Videos Needed in Nairobi, Kenya: iPhone 11+ or Samsung S21+ -- 3
 
 Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Nairobi-Kenya-40893387
@@ -422,35 +526,9 @@ Best regards
 
 ---
 
-## Walking Videos Needed in Cahul, Moldova: iPhone 11+ or Samsung S21+
+## Promote Dallas Home Services Directory
 
-Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Cahul-Moldova
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Walking Videos Needed in Cahul, Moldova: iPhone 11+ or Samsung S21+
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Walking Videos Needed in Depok, Indonesia: iPhone 11+ or Samsung S21+
-
-Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Depok-Indonesia
+Link: https://www.freelancer.com/projects/affiliate-marketing/Promote-Dallas-Home-Services-Directory
 
 Description: 
 
@@ -458,7 +536,7 @@ Description:
 
 Hello,
 
-I reviewed your project: Walking Videos Needed in Depok, Indonesia: iPhone 11+ or Samsung S21+
+I reviewed your project: Promote Dallas Home Services Directory
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -485,58 +563,6 @@ Description:
 Hello,
 
 I reviewed your project: YouTube Video & Short Editor - 02/01/2027 06:12 EST
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## iPhone Users Required for AI Training – Household Video Data Collection
-
-Link: https://www.freelancer.com/projects/data-collection/iPhone-Users-Required-for-Training
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: iPhone Users Required for AI Training – Household Video Data Collection
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Promote Dallas Home Services Directory
-
-Link: https://www.freelancer.com/projects/affiliate-marketing/Promote-Dallas-Home-Services-Directory
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Promote Dallas Home Services Directory
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -994,9 +1020,9 @@ Best regards
 
 ---
 
-## Walking Videos Needed in Novi Sad, Serbia: iPhone 11+ or Samsung S21+ -- 2
+## Walking Videos Needed in Cahul, Moldova: iPhone 11+ or Samsung S21+
 
-Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Novi-Sad-40893372
+Link: https://www.freelancer.com/projects/videography/Walking-Videos-Needed-Cahul-Moldova
 
 Description: 
 
@@ -1004,7 +1030,33 @@ Description:
 
 Hello,
 
-I reviewed your project: Walking Videos Needed in Novi Sad, Serbia: iPhone 11+ or Samsung S21+ -- 2
+I reviewed your project: Walking Videos Needed in Cahul, Moldova: iPhone 11+ or Samsung S21+
+
+I can help you create engaging, professional video content
+with clean editing, captions, suitable pacing, and attention
+to your target audience.
+
+I would first confirm your preferred style, duration,
+format, and deadline before beginning.
+
+I would be happy to discuss your requirements.
+
+Best regards
+
+
+---
+
+## Grow Our Social Networking App
+
+Link: https://www.freelancer.com/projects/digital-marketing/Grow-Our-Social-Networking-App
+
+Description: 
+
+### Proposal draft
+
+Hello,
+
+I reviewed your project: Grow Our Social Networking App
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
@@ -1265,32 +1317,6 @@ Description:
 Hello,
 
 I reviewed your project: Social Media Growth and Ads Manager
-
-I can help you create engaging, professional video content
-with clean editing, captions, suitable pacing, and attention
-to your target audience.
-
-I would first confirm your preferred style, duration,
-format, and deadline before beginning.
-
-I would be happy to discuss your requirements.
-
-Best regards
-
-
----
-
-## Photobook Designer Required – Premium Photo Albums & Reusable Templates
-
-Link: https://www.freelancer.com/projects/adobe-photoshop/Photobook-Designer-Required-Premium
-
-Description: 
-
-### Proposal draft
-
-Hello,
-
-I reviewed your project: Photobook Designer Required – Premium Photo Albums & Reusable Templates
 
 I can help you create engaging, professional video content
 with clean editing, captions, suitable pacing, and attention
